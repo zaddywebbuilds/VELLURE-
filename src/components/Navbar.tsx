@@ -5,10 +5,8 @@ import { siteConfig } from "@/lib/siteConfig";
 import { cn } from "@/lib/utils";
 
 const navLinks = [
-  { label: "Plushé", href: "#plushe" },
-  { label: "Silk Drip", href: "#silkdrip" },
-  { label: "Compare", href: "#compare" },
-  { label: "Prices", href: "#shop" },
+  { label: "What you get", href: "#collection" },
+  { label: "Price", href: "#shop" },
   { label: "FAQs", href: "#faq" },
 ];
 

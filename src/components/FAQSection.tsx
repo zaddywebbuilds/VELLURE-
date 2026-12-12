@@ -11,7 +11,7 @@ const faqs = [
   },
   {
     q: "How much does it cost?",
-    a: "Plushé is ₦25,000 and Silk Drip is ₦25,000. Both together come to ₦50,000. Delivery is charged separately and we confirm it for your area before you pay anything.",
+    a: "₦25,000 for the set, which contains both Plushé and Silk Drip. They are not sold separately. Delivery is charged on top and we confirm it for your area before you pay anything.",
   },
   {
     q: "When do I pay?",
@@ -110,9 +110,9 @@ function FAQItem({ faq, index }: { faq: (typeof faqs)[0]; index: number }) {
 
 export default function FAQSection() {
   return (
-    <section id="faq" className="relative py-12 md:py-16 bg-white overflow-hidden">
+    <section id="faq" className="relative py-10 md:py-14 bg-white overflow-hidden">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-10">
+        <div className="text-center mb-6">
           <m.p
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
@@ -146,7 +146,7 @@ export default function FAQSection() {
             loading="lazy"
             width={752}
             height={416}
-            className="w-full h-44 sm:h-56 object-cover object-top"
+            className="w-full h-36 sm:h-44 object-cover object-top"
           />
         </m.div>
 

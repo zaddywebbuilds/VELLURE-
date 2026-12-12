@@ -6,7 +6,7 @@ import { siteConfig } from "@/lib/siteConfig";
 
 export default function FinalCTASection() {
   return (
-    <section className="relative py-14 md:py-20 overflow-hidden">
+    <section className="relative py-12 md:py-16 overflow-hidden">
       {/* Rich gradient background */}
       <div className="absolute inset-0 bg-gradient-to-br from-deep-plum via-berry-magenta to-orchid-purple" />
 
@@ -34,7 +34,7 @@ export default function FinalCTASection() {
             loading="lazy"
             width={752}
             height={416}
-            className="w-full h-44 sm:h-56 object-cover"
+            className="w-full h-36 sm:h-44 object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-deep-plum/60 to-transparent" />
         </m.div>
@@ -59,7 +59,7 @@ export default function FinalCTASection() {
           transition={{ duration: 0.7, delay: 0.35 }}
           className="text-white/80 text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed"
         >
-          Plushé and Silk Drip are ₦25,000 each, or ₦50,000 for both. Fill in
+          The set is ₦25,000 and contains both Plushé and Silk Drip. Fill in
           the short form and we will confirm your total and delivery on
           WhatsApp before you pay anything.
         </m.p>

@@ -88,7 +88,7 @@ export default function HeroSection() {
             >
               Vellure makes two oral syrups you swallow: <strong className="text-white font-semibold">Plushé</strong>,
               for softness and closeness, and <strong className="text-white font-semibold">Silk Drip</strong>,
-              for comfort and natural moisture. {formatPrice(siteConfig.pricing.unitPrice)} each.
+              for comfort and natural moisture. Both come in one set for {formatPrice(siteConfig.pricing.setPrice)}.
             </m.p>
 
             <m.div

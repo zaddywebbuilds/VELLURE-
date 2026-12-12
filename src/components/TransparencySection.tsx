@@ -6,12 +6,17 @@ import type { VellureProduct } from "@/lib/siteConfig";
 import { siteConfig } from "@/lib/siteConfig";
 import { asset, formatPrice } from "@/lib/utils";
 
+const thumbnails: Record<VellureProduct["key"], string> = {
+  plushe: "/images/product-plushe-concept.webp",
+  silkDrip: "/images/product-silkdrip-concept.webp",
+};
+
 function ProductAccordion({
   product,
-  accentColor,
+  ringColor,
 }: {
   product: VellureProduct;
-  accentColor: string;
+  ringColor: string;
 }) {
   const [open, setOpen] = useState(false);
   const known = product.details.filter((d) => d.value !== null);
@@ -24,13 +29,14 @@ function ProductAccordion({
         aria-expanded={open}
       >
         <div className="flex items-center gap-4">
-          <div
-            className={`w-10 h-10 rounded-xl ${accentColor} flex items-center justify-center shrink-0`}
-          >
-            <span className="text-white font-display font-bold">
-              {product.name.charAt(0)}
-            </span>
-          </div>
+          <img
+            src={asset(thumbnails[product.key])}
+            alt=""
+            loading="lazy"
+            width={328}
+            height={307}
+            className={`w-11 h-11 rounded-xl object-cover shrink-0 ring-2 ${ringColor}`}
+          />
           <div>
             <h3 className="font-display text-lg font-bold text-deep-plum">
               {product.name}
@@ -84,15 +90,12 @@ function ProductAccordion({
                 </p>
               </div>
 
-              <div className="mt-4 flex items-baseline justify-between gap-4">
-                <span className="font-display text-xl font-bold text-deep-plum">
-                  {formatPrice(product.price)}
-                </span>
+              <div className="mt-4 text-right">
                 <a
                   href="#order"
-                  className="px-6 py-2.5 bg-gradient-to-r from-electric-pink to-berry-magenta text-white text-sm font-bold rounded-full hover:shadow-lg transition"
+                  className="inline-block px-6 py-2.5 bg-gradient-to-r from-electric-pink to-berry-magenta text-white text-sm font-bold rounded-full hover:shadow-lg transition"
                 >
-                  ORDER {product.name}
+                  ORDER THE SET &mdash; {formatPrice(siteConfig.pricing.setPrice)}
                 </a>
               </div>
             </div>
@@ -105,9 +108,9 @@ function ProductAccordion({
 
 export default function TransparencySection() {
   return (
-    <section className="relative py-12 md:py-16 bg-cream-ivory overflow-hidden">
+    <section className="relative py-10 md:py-14 bg-cream-ivory overflow-hidden">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-10">
+        <div className="text-center mb-6">
           <m.p
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
@@ -153,18 +156,18 @@ export default function TransparencySection() {
             loading="lazy"
             width={752}
             height={416}
-            className="w-full h-48 sm:h-64 md:h-72 object-cover"
+            className="w-full h-40 sm:h-48 md:h-56 object-cover"
           />
         </m.div>
 
         <div className="space-y-4">
           <ProductAccordion
             product={siteConfig.products.plushe}
-            accentColor="bg-gradient-to-br from-plushe-pink to-plushe-raspberry"
+            ringColor="ring-plushe-raspberry/40"
           />
           <ProductAccordion
             product={siteConfig.products.silkDrip}
-            accentColor="bg-gradient-to-br from-orchid-purple to-silk-violet"
+            ringColor="ring-orchid-purple/40"
           />
         </div>
       </div>

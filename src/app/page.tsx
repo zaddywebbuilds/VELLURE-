@@ -6,10 +6,8 @@ import EmpathySection from "@/components/EmpathySection";
 import AgitationSection from "@/components/AgitationSection";
 import SolutionSection from "@/components/SolutionSection";
 import ProductShowcase from "@/components/ProductShowcase";
-import ComparisonSection from "@/components/ComparisonSection";
 import TransparencySection from "@/components/TransparencySection";
 import TestimonialsSection from "@/components/TestimonialsSection";
-import ExperienceSection from "@/components/ExperienceSection";
 import BundleSection from "@/components/BundleSection";
 import HowToOrderSection from "@/components/HowToOrderSection";
 import OrderSection from "@/components/OrderSection";
@@ -35,13 +33,11 @@ export default function Home() {
         <AgitationSection />
         <SolutionSection />
         <ProductShowcase />
-        <ComparisonSection />
         <TransparencySection />
         <BundleSection />
         <TestimonialsSection />
         <OrderSection />
         <HowToOrderSection />
-        <ExperienceSection />
         <FAQSection />
         <FinalCTASection />
       </main>

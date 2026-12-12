@@ -38,18 +38,18 @@ const commitments = [
       </svg>
     ),
     title: "One clear price",
-    text: "₦25,000 for Plushé. ₦25,000 for Silk Drip. ₦50,000 for both. Delivery is quoted separately before you pay anything.",
+    text: "₦25,000 for the set, which contains both Plushé and Silk Drip. Delivery is quoted separately before you pay anything.",
   },
 ];
 
 export default function SolutionSection() {
   return (
-    <section id="why-vellure" className="relative py-12 md:py-16 overflow-hidden">
+    <section id="why-vellure" className="relative py-10 md:py-14 overflow-hidden">
       {/* Gradient bg */}
       <div className="absolute inset-0 bg-gradient-to-b from-cream-ivory via-plushe-blush/30 to-cream-ivory" />
 
       <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-10">
+        <div className="text-center mb-6">
           <m.p
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
@@ -92,7 +92,7 @@ export default function SolutionSection() {
               src={asset("/images/solution-warm-connection.webp")}
               alt=""
               loading="lazy"
-              className="w-full h-64 sm:h-80 lg:h-[360px] object-cover"
+              className="w-full h-48 sm:h-60 lg:h-72 object-cover"
             />
           </m.div>
 

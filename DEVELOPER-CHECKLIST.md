@@ -43,8 +43,11 @@ reliably increases lubrication, treats dryness, or improves a relationship.
 
 ## Commercial
 
-- [x] Unit price: ₦25,000 each, ₦50,000 for the pair. Set in
-      `siteConfig.pricing`.
+- [x] Price: ₦25,000 for the set, which contains both Plushé and Silk Drip.
+      Set in `siteConfig.pricing.setPrice`. The products are not sold
+      separately and no single-product price appears anywhere on the site.
+- [ ] Decide whether singles will ever be sold. If so, supply those prices;
+      the order form currently offers only whole sets.
 - [ ] Delivery fees by zone. The page currently says the fee is confirmed on
       WhatsApp, which is accurate but costs conversions. Publishing a table
       would be better.

@@ -35,12 +35,12 @@ const cardVariants = {
 
 export default function AgitationSection() {
   return (
-    <section className="relative py-12 md:py-16 bg-cream-ivory overflow-hidden">
+    <section className="relative py-10 md:py-14 bg-cream-ivory overflow-hidden">
       <div className="absolute top-10 right-10 w-64 h-64 bg-electric-pink/5 rounded-full blur-3xl" />
       <div className="absolute bottom-10 left-10 w-48 h-48 bg-orchid-purple/5 rounded-full blur-3xl" />
 
       <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-10">
+        <div className="text-center mb-6">
           <m.p
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
@@ -79,7 +79,7 @@ export default function AgitationSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7, delay: 0.1 }}
-          className="grid grid-cols-2 gap-3 md:gap-5 mb-14 max-w-3xl mx-auto"
+          className="grid grid-cols-2 gap-3 md:gap-5 mb-8 max-w-3xl mx-auto"
         >
           <div className="rounded-2xl overflow-hidden shadow-md">
             <img
@@ -90,7 +90,7 @@ export default function AgitationSection() {
               loading="lazy"
               width={640}
               height={360}
-              className="w-full h-40 sm:h-52 md:h-64 object-cover"
+              className="w-full h-32 sm:h-40 md:h-48 object-cover"
             />
           </div>
           <div className="rounded-2xl overflow-hidden shadow-md">
@@ -102,7 +102,7 @@ export default function AgitationSection() {
               loading="lazy"
               width={640}
               height={360}
-              className="w-full h-40 sm:h-52 md:h-64 object-cover"
+              className="w-full h-32 sm:h-40 md:h-48 object-cover"
             />
           </div>
         </m.div>
@@ -121,7 +121,7 @@ export default function AgitationSection() {
             >
               <div className="relative overflow-hidden rounded-3xl bg-white shadow-lg shadow-electric-pink/5 border border-electric-pink/10 h-full transition-all duration-500 hover:shadow-xl hover:shadow-electric-pink/10 hover:-translate-y-1">
                 {/* Card image */}
-                <div className="relative h-48 overflow-hidden">
+                <div className="relative h-36 overflow-hidden">
                   <img
                     src={asset(`/images/${card.image}-1280w.webp`)}
                     srcSet={srcSetFor(`/images/${card.image}`, [640, 1280])}

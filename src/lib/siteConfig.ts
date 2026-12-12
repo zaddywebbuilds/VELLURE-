@@ -19,7 +19,6 @@ export type VellureProduct = {
   name: string;
   tagline: string;
   format: string;
-  price: number;
   /** Founder-provided positioning, not an established clinical effect. */
   positioning: string;
   description: string;
@@ -30,7 +29,9 @@ export type VellureProduct = {
 // The one number to change if the business WhatsApp line changes.
 const WHATSAPP_NUMBER = "+234XXXXXXXXXX"; // REPLACE with the real Vellure number
 
-const UNIT_PRICE = 25000;
+// Vellure sells one thing: the set containing both products. There is no
+// single-product price, so none is shown anywhere on the site.
+const SET_PRICE = 25000;
 
 export const siteConfig = {
   brand: {
@@ -56,11 +57,8 @@ export const siteConfig = {
   },
 
   pricing: {
-    unitPrice: UNIT_PRICE,
-    duoPrice: UNIT_PRICE * 2,
+    setPrice: SET_PRICE,
     currency: "₦",
-    // No discount is advertised. Only the business may set one.
-    duoDiscount: null as number | null,
   },
 
   products: {
@@ -69,7 +67,6 @@ export const siteConfig = {
       name: "PLUSHÉ",
       tagline: "For softness and closeness.",
       format: "Oral syrup, taken by mouth",
-      price: UNIT_PRICE,
       positioning:
         "Plushé is the jar in the Vellure pair. The founder positions it around a soft, plush intimate experience and the theme of bonding with your partner.",
       description:
@@ -92,7 +89,6 @@ export const siteConfig = {
       name: "SILK DRIP",
       tagline: "For natural moisture and comfort.",
       format: "Oral syrup, taken by mouth",
-      price: UNIT_PRICE,
       positioning:
         "Silk Drip is the bottle in the Vellure pair. The founder positions it around natural moisture, intimate comfort and the theme of sensual flow.",
       description:
@@ -110,11 +106,12 @@ export const siteConfig = {
       ],
     } satisfies VellureProduct,
 
-    bundle: {
-      name: "THE VELLURE DUO",
-      price: UNIT_PRICE * 2,
+    set: {
+      name: "THE VELLURE SET",
+      price: SET_PRICE,
+      contents: "One Plushé jar and one Silk Drip bottle",
       description:
-        "One Plushé and one Silk Drip, ordered together. They are sold as a pair for convenience only. Taking both is not advised unless a pharmacist or doctor who knows your health has told you it is suitable for you.",
+        "Plushé and Silk Drip come together as one set. They are packaged as a pair for convenience, not as a combined course. Taking both is not advised unless a pharmacist or doctor who knows your health has told you it is suitable for you.",
     },
   },
 
