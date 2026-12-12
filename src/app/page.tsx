@@ -12,6 +12,7 @@ import TestimonialsSection from "@/components/TestimonialsSection";
 import ExperienceSection from "@/components/ExperienceSection";
 import BundleSection from "@/components/BundleSection";
 import HowToOrderSection from "@/components/HowToOrderSection";
+import OrderSection from "@/components/OrderSection";
 import FAQSection from "@/components/FAQSection";
 import FinalCTASection from "@/components/FinalCTASection";
 import Footer from "@/components/Footer";
@@ -27,6 +28,8 @@ export default function Home() {
       </div>
 
       <main>
+        {/* Funnel order: concern, consequence, trust, products, price,
+            then the order form, with everything after it supporting the sale. */}
         <HeroSection />
         <EmpathySection />
         <AgitationSection />
@@ -34,10 +37,11 @@ export default function Home() {
         <ProductShowcase />
         <ComparisonSection />
         <TransparencySection />
-        <TestimonialsSection />
-        <ExperienceSection />
         <BundleSection />
+        <TestimonialsSection />
+        <OrderSection />
         <HowToOrderSection />
+        <ExperienceSection />
         <FAQSection />
         <FinalCTASection />
       </main>

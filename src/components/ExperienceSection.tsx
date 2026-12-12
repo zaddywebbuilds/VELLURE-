@@ -1,7 +1,7 @@
 "use client";
 
 import { m } from "framer-motion";
-import { asset, getWhatsAppUrl } from "@/lib/utils";
+import { asset } from "@/lib/utils";
 
 const features = [
   {
@@ -49,11 +49,11 @@ const features = [
 
 export default function ExperienceSection() {
   return (
-    <section className="relative py-24 md:py-32 overflow-hidden bg-gradient-to-br from-deep-plum via-berry-magenta/80 to-deep-plum">
+    <section className="relative py-12 md:py-16 overflow-hidden bg-gradient-to-br from-deep-plum via-berry-magenta/80 to-deep-plum">
       <div className="absolute inset-0 opacity-10 bg-[radial-gradient(ellipse_at_top_right,rgba(255,200,61,0.2),transparent_60%)]" />
 
       <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-14">
+        <div className="text-center mb-10">
           <m.p
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
@@ -143,16 +143,14 @@ export default function ExperienceSection() {
           className="text-center mt-12"
         >
           <a
-            href={getWhatsAppUrl("Hi Vellure! I have a question about your products.")}
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#order"
             className="inline-flex items-center gap-2 px-8 py-4 bg-white/10 border border-white/20 text-white font-semibold rounded-full hover:bg-white/20 transition-all duration-300"
           >
             <svg viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5">
               <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
               <path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2z" fillRule="evenodd" clipRule="evenodd" />
             </svg>
-            Chat With Us Privately
+            PLACE YOUR ORDER
           </a>
         </m.div>
       </div>

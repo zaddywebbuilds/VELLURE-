@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { getWhatsAppUrl } from "@/lib/utils";
+import { getWhatsAppUrl, isWhatsAppConfigured } from "@/lib/utils";
 
 export default function MobileStickyBar() {
   const [show, setShow] = useState(false);
@@ -21,11 +21,14 @@ export default function MobileStickyBar() {
     >
       <div className="flex gap-3 px-4 py-3">
         <a
-          href="#collection"
+          href="#order"
           className="flex-1 py-3 bg-gradient-to-r from-electric-pink to-berry-magenta text-white text-sm font-semibold rounded-full text-center hover:shadow-lg transition-shadow"
         >
-          Shop Collection
+          PLACE ORDER
         </a>
+        {/* Hidden until a real number is set, so it cannot open an empty
+            chat with whoever owns the placeholder number. */}
+        {isWhatsAppConfigured && (
         <a
           href={getWhatsAppUrl("Hi Vellure! I have a question.")}
           target="_blank"
@@ -38,6 +41,7 @@ export default function MobileStickyBar() {
           </svg>
           WhatsApp
         </a>
+        )}
       </div>
     </div>
   );

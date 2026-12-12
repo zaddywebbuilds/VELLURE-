@@ -3,14 +3,18 @@
 import type { ReactNode } from "react";
 import { m } from "framer-motion";
 import { siteConfig } from "@/lib/siteConfig";
+import { asset, formatPrice } from "@/lib/utils";
 
 export default function ComparisonSection() {
   const { plushe, silkDrip } = siteConfig.products;
 
   return (
-    <section className="relative py-24 md:py-32 bg-gradient-to-b from-cream-ivory to-white overflow-hidden">
+    <section
+      id="compare"
+      className="relative py-12 md:py-16 bg-gradient-to-b from-cream-ivory to-white overflow-hidden scroll-mt-28"
+    >
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
+        <div className="text-center mb-10">
           <m.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -18,7 +22,7 @@ export default function ComparisonSection() {
             transition={{ duration: 0.7 }}
             className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-deep-plum leading-tight mb-4"
           >
-            Two Personalities. One Vellure.
+            Which one is for you?
           </m.h2>
           <m.p
             initial={{ opacity: 0, y: 20 }}
@@ -27,7 +31,7 @@ export default function ComparisonSection() {
             transition={{ duration: 0.6, delay: 0.15 }}
             className="text-vellure-text-secondary text-lg max-w-xl mx-auto"
           >
-            Each product has its own character. Here is how they compare.
+            Both are oral syrups you swallow. They differ in what they are offered for.
           </m.p>
         </div>
 
@@ -42,8 +46,15 @@ export default function ComparisonSection() {
           <div className="relative bg-gradient-to-br from-plushe-blush to-white rounded-3xl md:rounded-r-none p-8 md:p-10 border border-plushe-pink/20">
             <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-plushe-pink to-plushe-raspberry rounded-t-3xl md:rounded-tr-none" />
 
-            <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-plushe-pink to-plushe-raspberry flex items-center justify-center mb-6 shadow-lg shadow-plushe-pink/20">
-              <span className="text-white font-display text-2xl font-bold">P</span>
+            <div className="rounded-2xl overflow-hidden mb-6 shadow-lg shadow-plushe-pink/20">
+              <img
+                src={asset("/images/compare-plushe.webp")}
+                alt="Plushé jar on pink satin"
+                loading="lazy"
+                width={752}
+                height={416}
+                className="w-full h-40 sm:h-48 object-cover"
+              />
             </div>
 
             <h3 className="font-display text-2xl font-bold text-deep-plum mb-1">
@@ -54,19 +65,36 @@ export default function ComparisonSection() {
             </p>
 
             <ul className="space-y-4">
-              <CompareRow icon="palette" text="Pink, peach and golden aesthetic" />
-              <CompareRow icon="heart" text="Soft, romantic personality" />
-              <CompareRow icon="droplet" text="Oral syrup (jar format)" />
-              <CompareRow icon="info" text="Product benefits pending verification" pending />
+              <CompareRow icon="heart" text="Offered around softness and closeness with your partner" />
+              <CompareRow icon="palette" text="Comes as a jar" />
+              <CompareRow icon="droplet" text="Oral syrup. You swallow it, you do not apply it" />
+              <CompareRow icon="info" text="Choose this one if closeness is what you are after" />
             </ul>
+
+            <p className="font-display text-2xl font-bold text-deep-plum mt-6 mb-4">
+              {formatPrice(plushe.price)}
+            </p>
+            <a
+              href="#order"
+              className="block text-center px-6 py-3.5 bg-gradient-to-r from-plushe-pink to-plushe-raspberry text-white font-bold rounded-full hover:shadow-lg transition-all duration-300"
+            >
+              ORDER {plushe.name}
+            </a>
           </div>
 
           {/* Silk Drip column */}
           <div className="relative bg-gradient-to-br from-soft-lilac/30 to-white rounded-3xl md:rounded-l-none p-8 md:p-10 border border-orchid-purple/20 md:border-l-0">
             <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-orchid-purple to-silk-fuchsia rounded-t-3xl md:rounded-tl-none" />
 
-            <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-orchid-purple to-silk-violet flex items-center justify-center mb-6 shadow-lg shadow-orchid-purple/20">
-              <span className="text-white font-display text-2xl font-bold">S</span>
+            <div className="rounded-2xl overflow-hidden mb-6 shadow-lg shadow-orchid-purple/20">
+              <img
+                src={asset("/images/compare-silkdrip.webp")}
+                alt="Silk Drip bottle on purple satin"
+                loading="lazy"
+                width={752}
+                height={416}
+                className="w-full h-40 sm:h-48 object-cover"
+              />
             </div>
 
             <h3 className="font-display text-2xl font-bold text-deep-plum mb-1">
@@ -77,11 +105,21 @@ export default function ComparisonSection() {
             </p>
 
             <ul className="space-y-4">
-              <CompareRow icon="palette" text="Purple, fuchsia and violet aesthetic" />
-              <CompareRow icon="zap" text="Bold, flowing personality" />
-              <CompareRow icon="droplet" text="Oral syrup (bottle format)" />
-              <CompareRow icon="info" text="Product benefits pending verification" pending />
+              <CompareRow icon="zap" text="Offered around natural moisture and intimate comfort" />
+              <CompareRow icon="palette" text="Comes as a bottle" />
+              <CompareRow icon="droplet" text="Oral syrup. You swallow it, you do not apply it" />
+              <CompareRow icon="info" text="Choose this one if comfort is what you are after" />
             </ul>
+
+            <p className="font-display text-2xl font-bold text-deep-plum mt-6 mb-4">
+              {formatPrice(silkDrip.price)}
+            </p>
+            <a
+              href="#order"
+              className="block text-center px-6 py-3.5 bg-gradient-to-r from-orchid-purple to-silk-fuchsia text-white font-bold rounded-full hover:shadow-lg transition-all duration-300"
+            >
+              ORDER {silkDrip.name}
+            </a>
           </div>
         </m.div>
       </div>

@@ -5,20 +5,20 @@ import { asset, srcSetFor } from "@/lib/utils";
 
 const cards = [
   {
-    title: "Too many promises.",
-    body: "Every other product claims to change your life overnight. But when you read closer, there are no ingredients listed, no dosage, no real explanation of what you are putting into your body.",
+    title: "You start avoiding it.",
+    body: "When you expect it to hurt, you stop looking forward to it. An early night, a headache, a sudden interest in finishing the dishes. Not because you stopped wanting him, but because your body learned to brace itself.",
     gradient: "from-electric-pink to-berry-magenta",
     image: "empathy-06",
   },
   {
-    title: "Not enough answers.",
-    body: "You want to know what is inside, how it works, and whether it is right for you. Instead, you get vague descriptions, recycled testimonials, and pressure to buy now.",
+    title: "He reads it as rejection.",
+    body: "He does not know about the discomfort because you have not found the words. All he sees is that you keep turning away. So he stops reaching out, and now there are two people in the bed feeling unwanted.",
     gradient: "from-orchid-purple to-silk-fuchsia",
     image: "empathy-08",
   },
   {
-    title: "Not enough privacy.",
-    body: "Shopping for intimate wellness should not feel like an announcement. But between loud market stalls and delivery packages with no discretion, privacy often feels like a luxury.",
+    title: "It wears you out.",
+    body: "Managing something you cannot explain is tiring. You carry it to work, into the kitchen, into every quiet evening. And the longer it goes unspoken, the harder it becomes to raise at all.",
     gradient: "from-sunset-coral to-honey-gold",
     image: "empathy-04",
   },
@@ -35,7 +35,7 @@ const cardVariants = {
 
 export default function AgitationSection() {
   return (
-    <section className="relative py-24 md:py-32 bg-cream-ivory overflow-hidden">
+    <section className="relative py-12 md:py-16 bg-cream-ivory overflow-hidden">
       <div className="absolute top-10 right-10 w-64 h-64 bg-electric-pink/5 rounded-full blur-3xl" />
       <div className="absolute bottom-10 left-10 w-48 h-48 bg-orchid-purple/5 rounded-full blur-3xl" />
 
@@ -47,7 +47,7 @@ export default function AgitationSection() {
             viewport={{ once: true }}
             className="text-electric-pink text-sm font-semibold tracking-[0.25em] uppercase mb-4"
           >
-            The Frustration
+            What It Costs
           </m.p>
 
           <m.h2
@@ -57,7 +57,7 @@ export default function AgitationSection() {
             transition={{ duration: 0.7 }}
             className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-deep-plum leading-tight mb-6"
           >
-            It Shouldn&apos;t Feel This Complicated.
+            The quiet distance nobody planned for.
           </m.h2>
 
           <m.p
@@ -67,10 +67,9 @@ export default function AgitationSection() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-vellure-text-secondary text-lg md:text-xl max-w-2xl mx-auto leading-relaxed"
           >
-            You search. You read reviews. You see another product promising
-            miracles. But the one thing you really want is something much
-            simpler: honest information, privacy, and the confidence to decide
-            for yourself.
+            Discomfort rarely stays in the bedroom. It works its way into how
+            you talk to each other, how often you reach out, and what each of
+            you quietly assumes the other is thinking.
           </m.p>
         </div>
 

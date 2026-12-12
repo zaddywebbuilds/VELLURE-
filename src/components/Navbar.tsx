@@ -5,12 +5,11 @@ import { siteConfig } from "@/lib/siteConfig";
 import { cn } from "@/lib/utils";
 
 const navLinks = [
-  { label: "The Collection", href: "#collection" },
-  { label: "Meet Plushé", href: "#plushe" },
-  { label: "Meet Silk Drip", href: "#silkdrip" },
-  { label: "Why Vellure", href: "#why-vellure" },
+  { label: "Plushé", href: "#plushe" },
+  { label: "Silk Drip", href: "#silkdrip" },
+  { label: "Compare", href: "#compare" },
+  { label: "Prices", href: "#shop" },
   { label: "FAQs", href: "#faq" },
-  { label: "Contact", href: "#contact" },
 ];
 
 export default function Navbar() {
@@ -72,10 +71,10 @@ export default function Navbar() {
               </a>
             ))}
             <a
-              href="#shop"
+              href="#order"
               className="ml-3 px-6 py-2.5 bg-gradient-to-r from-electric-pink to-berry-magenta text-white text-sm font-semibold rounded-full hover:shadow-lg hover:shadow-electric-pink/30 transition-all duration-300 hover:scale-105"
             >
-              Shop Now
+              PLACE ORDER
             </a>
           </div>
 
@@ -138,11 +137,11 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="#shop"
+            href="#order"
             onClick={() => setMenuOpen(false)}
             className="mt-4 px-10 py-3.5 bg-gradient-to-r from-electric-pink to-berry-magenta text-white text-lg font-semibold rounded-full hover:shadow-xl transition-all"
           >
-            Shop Now
+            PLACE ORDER
           </a>
         </div>
       </div>

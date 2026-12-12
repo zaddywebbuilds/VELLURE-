@@ -10,8 +10,8 @@ const commitments = [
         <path d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" strokeLinecap="round" strokeLinejoin="round"/>
       </svg>
     ),
-    title: "Privacy",
-    text: "Your personal wellness choices stay between you and Vellure. No unnecessary data collection. No public shopping experiences.",
+    title: "Ordered discreetly",
+    text: "You order from this page. Your parcel arrives in plain packaging with no product names printed on the outside.",
   },
   {
     icon: (
@@ -19,8 +19,8 @@ const commitments = [
         <path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" strokeLinecap="round" strokeLinejoin="round"/>
       </svg>
     ),
-    title: "Product Transparency",
-    text: "Clear ingredient lists, honest product descriptions, and straightforward answers about what each product is designed to do.",
+    title: "We say what we know",
+    text: "Where a detail is not confirmed yet, we leave it out rather than fill the gap with something that sounds good. Ask us and we will tell you straight.",
   },
   {
     icon: (
@@ -28,8 +28,8 @@ const commitments = [
         <path d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" strokeLinecap="round" strokeLinejoin="round"/>
       </svg>
     ),
-    title: "Thoughtful Support",
-    text: "Have a question you would rather not ask in public? Reach out on WhatsApp. We respond like you are talking to someone who actually cares.",
+    title: "A real person replies",
+    text: "When you place an order, someone reads it and confirms your total and delivery personally. No bot, no script, no judgement.",
   },
   {
     icon: (
@@ -37,19 +37,19 @@ const commitments = [
         <path d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" strokeLinecap="round" strokeLinejoin="round"/>
       </svg>
     ),
-    title: "Beautiful Presentation",
-    text: "Intimate wellness products deserve the same beauty and care as any part of your personal routine. Vellure is designed to look as good as it feels to shop.",
+    title: "One clear price",
+    text: "₦25,000 for Plushé. ₦25,000 for Silk Drip. ₦50,000 for both. Delivery is quoted separately before you pay anything.",
   },
 ];
 
 export default function SolutionSection() {
   return (
-    <section id="why-vellure" className="relative py-24 md:py-32 overflow-hidden">
+    <section id="why-vellure" className="relative py-12 md:py-16 overflow-hidden">
       {/* Gradient bg */}
       <div className="absolute inset-0 bg-gradient-to-b from-cream-ivory via-plushe-blush/30 to-cream-ivory" />
 
       <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
+        <div className="text-center mb-10">
           <m.p
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
@@ -66,7 +66,7 @@ export default function SolutionSection() {
             transition={{ duration: 0.7 }}
             className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-deep-plum leading-tight mb-4"
           >
-            Meet Vellure.
+            You deserve a straight answer.
           </m.h2>
 
           <m.p
@@ -76,7 +76,7 @@ export default function SolutionSection() {
             transition={{ duration: 0.6, delay: 0.15 }}
             className="font-display text-xl md:text-2xl italic text-vellure-text-secondary max-w-2xl mx-auto"
           >
-            &ldquo;A softer, more thoughtful way to explore intimate wellness.&rdquo;
+            &ldquo;Two products. Plain descriptions. No miracle talk.&rdquo;
           </m.p>
         </div>
 
@@ -104,14 +104,14 @@ export default function SolutionSection() {
             className="text-center lg:text-left"
           >
             <p className="text-vellure-text-secondary text-lg leading-relaxed mb-4">
-              Vellure was created around a simple belief: intimate wellness
-              deserves the same beauty, attention and care as every other part of
-              your personal routine.
+              Vellure makes two oral syrups, Plushé and Silk Drip. Both are
+              swallowed. Neither is a cream, a gel or a lubricant, and nothing
+              is applied to your body.
             </p>
             <p className="text-vellure-text-secondary text-lg leading-relaxed">
-              No awkward shopping experience. No unnecessary embarrassment. Just
-              an inviting space to explore, ask questions and discover products
-              with confidence.
+              We will tell you what each one is for in plain words, what it
+              costs, and what we have not confirmed yet. Then you decide. That
+              is the whole offer.
             </p>
           </m.div>
         </div>

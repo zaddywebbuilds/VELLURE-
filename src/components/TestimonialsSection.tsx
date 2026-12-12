@@ -6,9 +6,9 @@ export default function TestimonialsSection() {
   if (siteConfig.testimonials.length === 0) return null;
 
   return (
-    <section className="relative py-24 md:py-32 bg-gradient-to-b from-plushe-blush/40 to-cream-ivory overflow-hidden">
+    <section className="relative py-12 md:py-16 bg-gradient-to-b from-plushe-blush/40 to-cream-ivory overflow-hidden">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-14">
+        <div className="text-center mb-10">
           <p className="text-electric-pink text-sm font-semibold tracking-[0.25em] uppercase mb-4">
             Testimonials
           </p>

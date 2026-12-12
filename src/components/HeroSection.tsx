@@ -2,7 +2,8 @@
 
 import { useEffect, useState } from "react";
 import { m } from "framer-motion";
-import { asset, getWhatsAppUrl, srcSetFor } from "@/lib/utils";
+import { asset, formatPrice, srcSetFor } from "@/lib/utils";
+import { siteConfig } from "@/lib/siteConfig";
 
 type NetworkInfo = { saveData?: boolean; effectiveType?: string };
 
@@ -60,11 +61,11 @@ export default function HeroSection() {
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.15 }}
-              className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-[1.1] mb-6"
+              className="font-display text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-[1.15] mb-6"
             >
-              Your Private Moments Deserve a Little{" "}
+              When intimacy doesn&apos;t feel the way you want it to,{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-honey-gold via-sunset-coral to-electric-pink">
-                Luxury.
+                it&apos;s okay to ask questions.
               </span>
             </m.h1>
 
@@ -72,11 +73,22 @@ export default function HeroSection() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.35 }}
-              className="text-white/80 text-lg md:text-xl max-w-xl mx-auto lg:mx-0 mb-10 leading-relaxed"
+              className="text-white/85 text-lg md:text-xl max-w-xl mx-auto lg:mx-0 mb-8 leading-relaxed"
             >
-              Some moments deserve a little more thought, a little more
-              confidence, and a beautiful sense of privacy. Welcome to Vellure,
-              where intimate wellness meets colorful luxury.
+              Dryness, discomfort and changes in how your body responds can be
+              hard to talk about. You deserve to understand your options and
+              feel confident making your own decisions.
+            </m.p>
+
+            <m.p
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.7, delay: 0.42 }}
+              className="text-white/70 text-base max-w-xl mx-auto lg:mx-0 mb-9 leading-relaxed"
+            >
+              Vellure makes two oral syrups you swallow: <strong className="text-white font-semibold">Plushé</strong>,
+              for softness and closeness, and <strong className="text-white font-semibold">Silk Drip</strong>,
+              for comfort and natural moisture. {formatPrice(siteConfig.pricing.unitPrice)} each.
             </m.p>
 
             <m.div
@@ -86,20 +98,16 @@ export default function HeroSection() {
               className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start"
             >
               <a
-                href="#collection"
-                className="px-8 py-4 bg-gradient-to-r from-electric-pink to-sunset-coral text-white font-semibold text-lg rounded-full hover:shadow-2xl hover:shadow-electric-pink/40 transition-all duration-300 hover:scale-105 text-center"
+                href="#order"
+                className="px-10 py-4 bg-gradient-to-r from-electric-pink to-sunset-coral text-white font-bold text-lg rounded-full hover:shadow-2xl hover:shadow-electric-pink/40 transition-all duration-300 hover:scale-105 text-center"
               >
-                Explore the Collection
+                PLACE YOUR ORDER
               </a>
               <a
-                href={getWhatsAppUrl(
-                  "Hi Vellure! I have a question about your products."
-                )}
-                target="_blank"
-                rel="noopener noreferrer"
+                href="#collection"
                 className="px-8 py-4 border-2 border-white/30 text-white font-semibold text-lg rounded-full hover:bg-white/10 hover:border-white/50 transition-all duration-300 text-center"
               >
-                Ask Us Privately
+                See both products
               </a>
             </m.div>
           </div>

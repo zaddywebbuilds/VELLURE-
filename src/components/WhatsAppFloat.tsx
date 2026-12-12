@@ -2,12 +2,15 @@
 
 import { useState, useEffect } from "react";
 import { m, AnimatePresence } from "framer-motion";
-import { getWhatsAppUrl } from "@/lib/utils";
+import { getWhatsAppUrl, isWhatsAppConfigured } from "@/lib/utils";
 
 export default function WhatsAppFloat() {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
+    // Stays hidden until a real number is set, so it cannot open an empty
+    // chat with whoever owns the placeholder number.
+    if (!isWhatsAppConfigured) return;
     const timer = setTimeout(() => setVisible(true), 2000);
     return () => clearTimeout(timer);
   }, []);

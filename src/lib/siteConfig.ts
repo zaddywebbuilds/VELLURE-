@@ -1,109 +1,138 @@
 // ============================================================
 // VELLURE SITE CONFIGURATION
 // Update this file to change all editable content on the site.
-// A non-technical brand owner can update prices, contact info,
-// product details, testimonials, and policies here.
+// Prices, contact details and product copy all live here.
+//
+// Fields set to null are simply not rendered. They are the facts
+// the business has not supplied yet (ingredients, dosage, NAFDAC
+// registration and so on). Leave them null rather than guessing:
+// nothing here may be invented. See DEVELOPER-CHECKLIST.md.
 // ============================================================
+
+export type ProductDetail = {
+  label: string;
+  value: string | null;
+};
+
+export type VellureProduct = {
+  key: "plushe" | "silkDrip";
+  name: string;
+  tagline: string;
+  format: string;
+  price: number;
+  /** Founder-provided positioning, not an established clinical effect. */
+  positioning: string;
+  description: string;
+  differentiator: string;
+  details: ProductDetail[];
+};
+
+// The one number to change if the business WhatsApp line changes.
+const WHATSAPP_NUMBER = "+234XXXXXXXXXX"; // REPLACE with the real Vellure number
+
+const UNIT_PRICE = 25000;
 
 export const siteConfig = {
   brand: {
     name: "VELLURE",
-    tagline: "The Softer Side of Desire.",
+    tagline: "Intimate wellness, clearly explained.",
     description:
-      "Discover Vellure, a colorful intimate-wellness collection featuring Plushé and Silk Drip. Explore product details and shop with confidence.",
+      "Vellure makes Plushé and Silk Drip, two oral syrups for Nigerian women who want straight answers about intimate wellness. Order on this page.",
     url: "https://vellure.ng",
-    ogImage: "/images/og-image.jpg",
   },
 
   contact: {
-    whatsapp: "+234XXXXXXXXXX", // REPLACE with actual WhatsApp number
+    whatsapp: WHATSAPP_NUMBER,
     whatsappDisplay: "+234 XXX XXX XXXX",
-    instagram: "https://instagram.com/vellure.ng", // REPLACE
+    instagram: "https://instagram.com/vellure.ng",
     instagramHandle: "@vellure.ng",
-    email: "hello@vellure.ng", // REPLACE
-    address: "[Business address pending]",
+    email: "hello@vellure.ng",
   },
 
   announcement: {
-    text: "Welcome to Vellure. Your little world of intimate luxury.",
+    text: "Plushé and Silk Drip now available. Order below for delivery across Nigeria.",
     link: null as string | null,
     visible: true,
   },
 
+  pricing: {
+    unitPrice: UNIT_PRICE,
+    duoPrice: UNIT_PRICE * 2,
+    currency: "₦",
+    // No discount is advertised. Only the business may set one.
+    duoDiscount: null as number | null,
+  },
+
   products: {
     plushe: {
+      key: "plushe",
       name: "PLUSHÉ",
-      tagline: "Softness, Reimagined.",
-      format: "Oral syrup",
-      volume: "[VERIFY]",
-      price: "[PRICE]",
-      priceNumeric: null as number | null,
-      ingredients: "[VERIFY: Full ingredient list pending]",
-      intendedUse: "[VERIFY: Approved intended use pending]",
-      dosage: "[VERIFY: Dosage directions pending]",
-      registration: "[VERIFY: NAFDAC registration details pending]",
-      warnings: "[VERIFY: Warnings and contraindications pending]",
-      allergens: "[VERIFY: Allergen information pending]",
-      suitability: "[VERIFY: Suitability information pending]",
-      flavor: "[VERIFY]",
-      expiry: "[VERIFY]",
-      storage: "[VERIFY]",
-      image: "/images/plushe-product.jpg",
+      tagline: "For softness and closeness.",
+      format: "Oral syrup, taken by mouth",
+      price: UNIT_PRICE,
+      positioning:
+        "Plushé is the jar in the Vellure pair. The founder positions it around a soft, plush intimate experience and the theme of bonding with your partner.",
       description:
-        "Meet Plushé, the pink-hearted member of the Vellure collection. Sweet in personality, vibrant in presentation, and designed around the idea of treating your personal rituals with a little more care.",
-      whatsappMessage:
-        "Hi Vellure! I’m interested in Plushé. Could you share the ingredients, price, directions and delivery details?",
-    },
+        "Plushé is a syrup you swallow. It is not a cream, a gel or anything you apply to your body. Vellure offers it for women who want to feel more at ease and more connected during intimate moments.",
+      differentiator:
+        "Choose Plushé if what you are drawn to is softness and closeness with your partner.",
+      details: [
+        { label: "Format", value: "Oral syrup, taken by mouth" },
+        { label: "How it is used", value: "Swallowed. Not applied to the body." },
+        { label: "Volume", value: null },
+        { label: "Ingredients", value: null },
+        { label: "Directions and dosage", value: null },
+        { label: "NAFDAC registration", value: null },
+        { label: "Warnings", value: null },
+      ],
+    } satisfies VellureProduct,
+
     silkDrip: {
+      key: "silkDrip",
       name: "SILK DRIP",
-      tagline: "Let Intimacy Flow.",
-      format: "Oral syrup",
-      volume: "[VERIFY: approximately 60 mL, confirm before publishing]",
-      price: "[PRICE]",
-      priceNumeric: null as number | null,
-      ingredients: "[VERIFY: Full ingredient list pending]",
-      intendedUse: "[VERIFY: Approved intended use pending]",
-      dosage: "[VERIFY: Dosage directions pending]",
-      registration: "[VERIFY: NAFDAC registration details pending]",
-      warnings: "[VERIFY: Warnings and contraindications pending]",
-      allergens: "[VERIFY: Allergen information pending]",
-      suitability: "[VERIFY: Suitability information pending]",
-      flavor: "[VERIFY]",
-      expiry: "[VERIFY]",
-      storage: "[VERIFY]",
-      image: "/images/silkdrip-product.jpg",
+      tagline: "For natural moisture and comfort.",
+      format: "Oral syrup, taken by mouth",
+      price: UNIT_PRICE,
+      positioning:
+        "Silk Drip is the bottle in the Vellure pair. The founder positions it around natural moisture, intimate comfort and the theme of sensual flow.",
       description:
-        "Meet Silk Drip, the bold and mysterious member of the Vellure collection. With its expressive purple identity and glossy finish, it’s designed to bring a little beauty to the conversation around intimate wellness.",
-      whatsappMessage:
-        "Hi Vellure! I’m interested in Silk Drip. Could you share the ingredients, price, directions and delivery details?",
-    },
+        "Silk Drip is a syrup you swallow. It is not a lubricant and it is not applied to your body. Vellure offers it for women whose interest is comfort and natural moisture.",
+      differentiator:
+        "Choose Silk Drip if what you are drawn to is comfort and natural moisture.",
+      details: [
+        { label: "Format", value: "Oral syrup, taken by mouth" },
+        { label: "How it is used", value: "Swallowed. Not applied to the body." },
+        { label: "Volume", value: null },
+        { label: "Ingredients", value: null },
+        { label: "Directions and dosage", value: null },
+        { label: "NAFDAC registration", value: null },
+        { label: "Warnings", value: null },
+      ],
+    } satisfies VellureProduct,
+
     bundle: {
       name: "THE VELLURE DUO",
-      price: "[PRICE]",
-      priceNumeric: null as number | null,
-      savings: "[VERIFY: Confirm bundle savings]",
-      whatsappMessage:
-        "Hi Vellure! I’d like to order the Vellure Duo (Plushé + Silk Drip). Could you share the bundle price, ingredients and delivery details?",
+      price: UNIT_PRICE * 2,
+      description:
+        "One Plushé and one Silk Drip, ordered together. They are sold as a pair for convenience only. Taking both is not advised unless a pharmacist or doctor who knows your health has told you it is suitable for you.",
     },
   },
 
   delivery: {
-    areas: "[VERIFY: Delivery regions pending]",
-    timeframe: "[VERIFY: Delivery timeframe pending]",
-    fee: "[VERIFY: Shipping fees pending]",
-    discreet: "[VERIFY: Confirm discreet packaging is available]",
-    cashOnDelivery: "[VERIFY: Confirm COD availability]",
+    // Nothing here is invented. The fee is quoted per order on WhatsApp.
+    areas: "Nationwide delivery across Nigeria",
+    feeNote: "Delivery fee is confirmed with you on WhatsApp before you pay.",
+    packaging:
+      "Orders are sent in plain, unmarked packaging with no product names on the outside.",
+    timeframe: null as string | null,
   },
 
-  payment: {
-    methods: "[VERIFY: Payment methods pending]",
-    gateway: null as string | null,
-  },
-
-  policies: {
-    refund: "[VERIFY: Refund/return policy pending]",
-    privacy: "[VERIFY: Privacy policy pending]",
-    terms: "[VERIFY: Terms and conditions pending]",
+  order: {
+    heading: "Place your order",
+    subheading:
+      "Fill in your details and we will confirm your total and delivery on WhatsApp.",
+    // The order form opens WhatsApp with this at the top of the message.
+    messageTitle: "NEW VELLURE ORDER",
   },
 
   testimonials: [] as Array<{
@@ -111,18 +140,12 @@ export const siteConfig = {
     location?: string;
     text: string;
     product: "plushe" | "silkdrip" | "both";
-    rating?: number;
     verified: boolean;
   }>,
-  // Testimonials are hidden when this array is empty.
-  // Add verified customer testimonials in this format:
-  // { name: "Amara", location: "Lagos", text: "...", product: "plushe", verified: true }
+  // Hidden while empty. Only add real, verified customer feedback.
+};
 
-  legal: {
-    businessName: "[VERIFY: Registered business name]",
-    rcNumber: "[VERIFY: RC number pending]",
-    nafdac: "[VERIFY: NAFDAC registration pending]",
-  },
-} as const;
-
-export type Product = "plushe" | "silkDrip";
+export const products: VellureProduct[] = [
+  siteConfig.products.plushe,
+  siteConfig.products.silkDrip,
+];

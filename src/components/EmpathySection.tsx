@@ -14,7 +14,7 @@ const fadeUp = {
 
 export default function EmpathySection() {
   return (
-    <section className="relative py-24 md:py-32 overflow-hidden bg-gradient-to-br from-deep-plum via-berry-magenta/90 to-deep-plum">
+    <section className="relative py-12 md:py-16 overflow-hidden bg-gradient-to-br from-deep-plum via-berry-magenta/90 to-deep-plum">
       <div className="absolute inset-0 opacity-10 bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.15),transparent_70%)]" />
 
       <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -38,7 +38,7 @@ export default function EmpathySection() {
             custom={1}
             className="font-display text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-4"
           >
-            Some Things Are Harder to Talk About.
+            Some things are harder to say out loud.
           </m.h2>
 
           <m.p
@@ -49,7 +49,7 @@ export default function EmpathySection() {
             custom={2}
             className="text-white/70 text-xl md:text-2xl font-display italic"
           >
-            Especially when they&apos;re personal.
+            Especially when they are about your own body.
           </m.p>
         </div>
 
@@ -82,10 +82,10 @@ export default function EmpathySection() {
             custom={3}
             className="text-white/85 text-lg md:text-xl leading-relaxed"
           >
-            Maybe you have had questions about your body but did not know who to
-            ask. The kind of questions you would not bring up at the salon or
-            type into a group chat. The kind you keep turning over quietly,
-            hoping for a clear, honest answer.
+            Maybe intimacy has started to feel uncomfortable, and dryness turns
+            something that should be close into something you brace yourself
+            for. Maybe you have caught yourself counting how long it will last
+            instead of enjoying it.
           </m.p>
 
           <m.p
@@ -96,10 +96,10 @@ export default function EmpathySection() {
             custom={4}
             className="text-white/85 text-lg md:text-xl leading-relaxed"
           >
-            Maybe you have searched for something to help you feel more
-            comfortable, only to find products making promises that sound too
-            good to be true. No ingredient lists. No real explanations. Just
-            bold claims and flashy packaging.
+            Maybe your body simply does not respond the way it used to, and no
+            one warned you that this could happen. Not after childbirth, not
+            with stress, not with the ordinary business of being tired for
+            months at a time.
           </m.p>
 
           <m.p
@@ -110,10 +110,10 @@ export default function EmpathySection() {
             custom={5}
             className="text-white/85 text-lg md:text-xl leading-relaxed"
           >
-            Maybe you simply want to shop for yourself without announcing your
-            private business to everyone. Without the awkward looks, the loud
-            conversations at the counter, or the feeling that your personal
-            choices are on display.
+            Maybe you have wanted to explain it to your partner and could not
+            find the opening. How do you start that conversation over dinner?
+            So you say nothing, and the silence settles in and makes itself
+            comfortable.
           </m.p>
 
           <m.p
@@ -124,9 +124,9 @@ export default function EmpathySection() {
             custom={6}
             className="text-white/85 text-lg md:text-xl leading-relaxed"
           >
-            You are not asking for miracles. You are asking for respect,
-            privacy, and the kind of straightforward information that lets you
-            make a decision with confidence.
+            And maybe you have gone looking for something that might help, only
+            to meet product after product shouting big promises with nothing
+            behind them. No straight answers. Just noise.
           </m.p>
         </div>
 
@@ -184,8 +184,8 @@ export default function EmpathySection() {
           custom={7}
           className="mt-12 text-xl md:text-2xl font-display font-semibold text-honey-gold leading-relaxed text-center max-w-4xl mx-auto"
         >
-          &ldquo;Whatever brought you here, your questions deserve respect. And
-          your choices deserve clarity.&rdquo;
+          &ldquo;None of this makes you broken. It makes you a woman with a
+          question nobody gave you a safe place to ask.&rdquo;
         </m.p>
       </div>
     </section>

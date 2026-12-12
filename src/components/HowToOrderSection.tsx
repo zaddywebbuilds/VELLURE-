@@ -1,34 +1,34 @@
 "use client";
 
 import { m } from "framer-motion";
-import { asset, getWhatsAppUrl } from "@/lib/utils";
+import { asset } from "@/lib/utils";
 
 const steps = [
   {
     num: "01",
-    title: "Explore",
-    text: "Browse the collection and read the product information. Take your time. There is no pressure here.",
+    title: "Fill the form",
+    text: "Pick Plushé, Silk Drip or both, choose your quantity, and enter your name, phone, city and nearest bus stop.",
     gradient: "from-plushe-pink to-sunset-coral",
   },
   {
     num: "02",
-    title: "Choose",
-    text: "Select the product that fits your preferences. Not sure? Ask us privately on WhatsApp and we will help.",
+    title: "Send on WhatsApp",
+    text: "Tapping Place Order opens WhatsApp with your order already written out. Press send and it reaches us.",
     gradient: "from-electric-pink to-berry-magenta",
   },
   {
     num: "03",
-    title: "Order",
-    text: "Place your order through WhatsApp or our checkout. Your purchase arrives in plain, discreet packaging.",
+    title: "We confirm",
+    text: "We reply with your total and the delivery fee for your area. Nothing is final until you have agreed it.",
     gradient: "from-orchid-purple to-silk-fuchsia",
   },
 ];
 
 export default function HowToOrderSection() {
   return (
-    <section className="relative py-24 md:py-32 bg-cream-ivory overflow-hidden">
+    <section className="relative py-12 md:py-16 bg-cream-ivory overflow-hidden">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-14">
+        <div className="text-center mb-10">
           <m.p
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
@@ -45,7 +45,7 @@ export default function HowToOrderSection() {
             transition={{ duration: 0.7 }}
             className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-deep-plum leading-tight"
           >
-            Your Vellure Moment Starts Here.
+            Ordering takes two minutes.
           </m.h2>
         </div>
 
@@ -107,10 +107,20 @@ export default function HowToOrderSection() {
               outside to say what is inside. No branding, no product names, no
               awkward questions at the gate.
             </p>
-            <p className="mt-3 text-sm text-honey-gold/90 italic">
-              Delivery coverage and timelines are being confirmed. Message us to
-              check your area.
-            </p>
+            <ul className="mt-4 space-y-2 text-sm text-vellure-text-secondary">
+              <li>
+                <strong className="text-deep-plum">Delivery:</strong> nationwide
+                across Nigeria.
+              </li>
+              <li>
+                <strong className="text-deep-plum">Delivery fee:</strong> quoted
+                for your area on WhatsApp before you pay.
+              </li>
+              <li>
+                <strong className="text-deep-plum">Confirmation:</strong> your
+                order is only confirmed once we reply to your WhatsApp message.
+              </li>
+            </ul>
           </div>
         </m.div>
 
@@ -122,18 +132,10 @@ export default function HowToOrderSection() {
           className="text-center mt-14 flex flex-col sm:flex-row gap-4 justify-center"
         >
           <a
-            href="#collection"
-            className="px-8 py-4 bg-gradient-to-r from-electric-pink to-berry-magenta text-white font-semibold rounded-full hover:shadow-xl hover:shadow-electric-pink/30 transition-all duration-300 hover:scale-105"
+            href="#order"
+            className="px-10 py-4 bg-gradient-to-r from-electric-pink to-berry-magenta text-white font-bold rounded-full hover:shadow-xl hover:shadow-electric-pink/30 transition-all duration-300 hover:scale-105"
           >
-            Shop Collection
-          </a>
-          <a
-            href={getWhatsAppUrl("Hi Vellure! I would like to place an order.")}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="px-8 py-4 border-2 border-electric-pink/30 text-electric-pink font-semibold rounded-full hover:bg-electric-pink/5 transition-all duration-300"
-          >
-            Order on WhatsApp
+            PLACE YOUR ORDER
           </a>
         </m.div>
       </div>

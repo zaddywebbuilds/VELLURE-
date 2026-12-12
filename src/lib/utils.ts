@@ -14,18 +14,16 @@ export function srcSetFor(base: string, widths: number[]): string {
   return widths.map((w) => `${asset(`${base}-${w}w.webp`)} ${w}w`).join(", ");
 }
 
+/** False while siteConfig still holds the placeholder number. */
+export const isWhatsAppConfigured = !/x/i.test(siteConfig.contact.whatsapp);
+
 export function getWhatsAppUrl(message: string): string {
   const phone = siteConfig.contact.whatsapp.replace(/[^0-9]/g, "");
   return `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
 }
 
-export function formatPrice(price: string | number | null): string {
-  if (price === null) return "₦[PRICE]";
-  if (typeof price === "number") {
-    return "₦" + price.toLocaleString("en-NG");
-  }
-  if (price.startsWith("[")) return "₦" + price;
-  return price;
+export function formatPrice(price: number): string {
+  return "₦" + price.toLocaleString("en-NG");
 }
 
 export function cn(...classes: (string | false | null | undefined)[]): string {
