@@ -107,13 +107,13 @@ export default function ProductShowcase() {
   return (
     <section
       id="collection"
-      className="relative py-10 md:py-14 overflow-hidden bg-gradient-to-b from-cream-ivory to-white scroll-mt-24"
+      className="relative py-6 md:py-8 overflow-hidden bg-gradient-to-b from-cream-ivory to-white scroll-mt-24"
     >
       <div className="absolute top-10 right-0 w-72 h-72 bg-plushe-pink/10 rounded-full blur-3xl" />
       <div className="absolute bottom-10 left-0 w-72 h-72 bg-orchid-purple/10 rounded-full blur-3xl" />
 
       <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6">
-        <div className="text-center mb-6">
+        <div className="text-center mb-5">
           <p className="text-electric-pink text-sm font-semibold tracking-[0.25em] uppercase mb-2">
             What you get
           </p>
@@ -134,15 +134,8 @@ export default function ProductShowcase() {
           <ProductCard product={silkDrip} index={1} />
         </div>
 
-        <p className="text-center text-xs text-vellure-text-secondary/70 italic mt-5 max-w-2xl mx-auto">
-          Ingredients, directions and registration details are not published
-          here yet. Ask before ordering if you need them first, and speak to a
-          pharmacist or doctor if you are pregnant, breastfeeding, taking
-          medication or managing a health condition. Packaging shown is a
-          concept rendering.
-        </p>
-
-        <div className="text-center mt-6">
+        {/* No disclaimer here. It lives once, in the Straight talk section. */}
+        <div className="text-center mt-5">
           <a
             href="#order"
             className="inline-block px-10 py-4 bg-gradient-to-r from-electric-pink via-berry-magenta to-orchid-purple text-white font-bold rounded-full hover:shadow-xl hover:shadow-electric-pink/30 transition-all duration-300 hover:scale-105"

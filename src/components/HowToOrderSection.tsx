@@ -26,9 +26,9 @@ const steps = [
 
 export default function HowToOrderSection() {
   return (
-    <section className="relative py-10 md:py-14 bg-cream-ivory overflow-hidden">
+    <section className="relative py-6 md:py-8 bg-cream-ivory overflow-hidden">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-6">
+        <div className="text-center mb-5">
           <m.p
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
@@ -88,7 +88,7 @@ export default function HowToOrderSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.05 }}
           transition={{ duration: 0.8, delay: 0.3 }}
-          className="mt-10 grid lg:grid-cols-2 gap-8 lg:gap-12 items-center max-w-4xl mx-auto"
+          className="mt-6 grid lg:grid-cols-2 gap-8 lg:gap-12 items-center max-w-4xl mx-auto"
         >
           <div className="rounded-3xl overflow-hidden shadow-xl shadow-electric-pink/10">
             <img
@@ -129,7 +129,7 @@ export default function HowToOrderSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.5 }}
-          className="text-center mt-10 flex flex-col sm:flex-row gap-4 justify-center"
+          className="text-center mt-6 flex flex-col sm:flex-row gap-4 justify-center"
         >
           <a
             href="#order"

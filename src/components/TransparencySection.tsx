@@ -108,9 +108,9 @@ function ProductAccordion({
 
 export default function TransparencySection() {
   return (
-    <section className="relative py-10 md:py-14 bg-cream-ivory overflow-hidden">
+    <section className="relative py-6 md:py-8 bg-cream-ivory overflow-hidden">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-6">
+        <div className="text-center mb-5">
           <m.p
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
@@ -148,7 +148,7 @@ export default function TransparencySection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.05 }}
           transition={{ duration: 0.7 }}
-          className="mb-8 rounded-3xl overflow-hidden shadow-xl shadow-electric-pink/10"
+          className="mb-6 rounded-3xl overflow-hidden shadow-xl shadow-electric-pink/10"
         >
           <img
             src={asset("/images/transparency-duo.webp")}

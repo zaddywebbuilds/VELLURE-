@@ -44,12 +44,12 @@ const commitments = [
 
 export default function SolutionSection() {
   return (
-    <section id="why-vellure" className="relative py-10 md:py-14 overflow-hidden">
+    <section id="why-vellure" className="relative py-6 md:py-8 overflow-hidden">
       {/* Gradient bg */}
       <div className="absolute inset-0 bg-gradient-to-b from-cream-ivory via-plushe-blush/30 to-cream-ivory" />
 
       <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-6">
+        <div className="text-center mb-5">
           <m.p
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}

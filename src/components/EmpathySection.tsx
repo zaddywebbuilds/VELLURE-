@@ -14,7 +14,7 @@ const fadeUp = {
 
 export default function EmpathySection() {
   return (
-    <section className="relative py-10 md:py-14 overflow-hidden bg-gradient-to-br from-deep-plum via-berry-magenta/90 to-deep-plum">
+    <section className="relative py-6 md:py-8 overflow-hidden bg-gradient-to-br from-deep-plum via-berry-magenta/90 to-deep-plum">
       <div className="absolute inset-0 opacity-10 bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.15),transparent_70%)]" />
 
       <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -59,7 +59,7 @@ export default function EmpathySection() {
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true, amount: 0.1 }}
           transition={{ duration: 0.8 }}
-          className="mb-8 rounded-3xl overflow-hidden shadow-2xl shadow-black/30 max-w-3xl mx-auto"
+          className="mb-6 rounded-3xl overflow-hidden shadow-2xl shadow-black/30 max-w-3xl mx-auto"
         >
           <img
             src={asset("/images/empathy-01-1280w.webp")}
@@ -136,7 +136,7 @@ export default function EmpathySection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.05 }}
           transition={{ duration: 0.7, delay: 0.1 }}
-          className="grid grid-cols-3 gap-3 md:gap-4 mt-8 max-w-4xl mx-auto"
+          className="grid grid-cols-3 gap-3 md:gap-4 mt-6 max-w-4xl mx-auto"
         >
           <div className="rounded-2xl overflow-hidden shadow-lg shadow-black/20">
             <img
@@ -182,7 +182,7 @@ export default function EmpathySection() {
           viewport={{ once: true, amount: 0.05 }}
           variants={fadeUp}
           custom={7}
-          className="mt-8 text-xl md:text-2xl font-display font-semibold text-honey-gold leading-relaxed text-center max-w-4xl mx-auto"
+          className="mt-6 text-xl md:text-2xl font-display font-semibold text-honey-gold leading-relaxed text-center max-w-4xl mx-auto"
         >
           &ldquo;None of this makes you broken. It makes you a woman with a
           question nobody gave you a safe place to ask.&rdquo;

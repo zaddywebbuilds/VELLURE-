@@ -10,12 +10,12 @@ export default function BundleSection() {
   return (
     <section
       id="shop"
-      className="relative py-10 md:py-14 overflow-hidden bg-gradient-to-br from-plushe-blush/50 via-cream-ivory to-soft-lilac/30 scroll-mt-24"
+      className="relative py-6 md:py-8 overflow-hidden bg-gradient-to-br from-plushe-blush/50 via-cream-ivory to-soft-lilac/30 scroll-mt-24"
     >
       <div className="absolute top-16 -right-20 w-72 h-72 bg-electric-pink/5 rounded-full blur-3xl" />
 
       <div className="relative z-10 max-w-3xl mx-auto px-4 sm:px-6">
-        <div className="text-center mb-6">
+        <div className="text-center mb-5">
           <p className="text-electric-pink text-sm font-semibold tracking-[0.25em] uppercase mb-2">
             The price
           </p>

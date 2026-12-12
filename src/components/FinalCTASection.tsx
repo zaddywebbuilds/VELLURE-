@@ -6,7 +6,7 @@ import { siteConfig } from "@/lib/siteConfig";
 
 export default function FinalCTASection() {
   return (
-    <section className="relative py-12 md:py-16 overflow-hidden">
+    <section className="relative py-8 md:py-10 overflow-hidden">
       {/* Rich gradient background */}
       <div className="absolute inset-0 bg-gradient-to-br from-deep-plum via-berry-magenta to-orchid-purple" />
 

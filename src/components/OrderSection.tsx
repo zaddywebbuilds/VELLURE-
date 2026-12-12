@@ -90,13 +90,13 @@ export default function OrderSection() {
   return (
     <section
       id="order"
-      className="relative py-10 md:py-14 overflow-hidden bg-gradient-to-br from-plushe-blush/60 via-cream-ivory to-soft-lilac/40 scroll-mt-24"
+      className="relative py-6 md:py-8 overflow-hidden bg-gradient-to-br from-plushe-blush/60 via-cream-ivory to-soft-lilac/40 scroll-mt-24"
     >
       <div className="absolute top-10 -right-20 w-72 h-72 bg-electric-pink/10 rounded-full blur-3xl" />
       <div className="absolute bottom-10 -left-20 w-64 h-64 bg-orchid-purple/10 rounded-full blur-3xl" />
 
       <div className="relative z-10 max-w-2xl mx-auto px-4 sm:px-6">
-        <div className="text-center mb-6">
+        <div className="text-center mb-5">
           <p className="text-electric-pink text-sm font-semibold tracking-[0.25em] uppercase mb-2">
             Order
           </p>

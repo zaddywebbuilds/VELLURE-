@@ -30,10 +30,6 @@ const faqs = [
     a: "We have not published the ingredient list or the dosage directions on this page yet, and we would rather leave them out than print something we cannot stand behind. If you want those details before you order, message us and ask. It is a fair question.",
   },
   {
-    q: "Are they registered with NAFDAC?",
-    a: "We have not published registration details on this page. Please ask us directly if this matters to your decision, and we will tell you exactly where things stand.",
-  },
-  {
     q: "Can I take both at the same time?",
     a: "Please do not assume so. They are sold as a pair for convenience, not as a combined course. Check with a pharmacist or doctor who knows your health before taking both.",
   },
@@ -110,9 +106,9 @@ function FAQItem({ faq, index }: { faq: (typeof faqs)[0]; index: number }) {
 
 export default function FAQSection() {
   return (
-    <section id="faq" className="relative py-10 md:py-14 bg-white overflow-hidden">
+    <section id="faq" className="relative py-6 md:py-8 bg-white overflow-hidden">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-6">
+        <div className="text-center mb-5">
           <m.p
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
