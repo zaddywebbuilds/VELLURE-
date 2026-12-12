@@ -1,7 +1,7 @@
 "use client";
 
 import { m } from "framer-motion";
-import { getWhatsAppUrl } from "@/lib/utils";
+import { asset, getWhatsAppUrl } from "@/lib/utils";
 
 const steps = [
   {
@@ -92,7 +92,7 @@ export default function HowToOrderSection() {
         >
           <div className="rounded-3xl overflow-hidden shadow-xl shadow-electric-pink/10">
             <img
-              src="/images/checkout-unboxing.webp"
+              src={asset("/images/checkout-unboxing.webp")}
               alt=""
               loading="lazy"
               className="w-full h-56 sm:h-72 object-cover"

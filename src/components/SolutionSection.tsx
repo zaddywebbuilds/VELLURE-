@@ -1,6 +1,7 @@
 "use client";
 
 import { m } from "framer-motion";
+import { asset } from "@/lib/utils";
 
 const commitments = [
   {
@@ -88,7 +89,7 @@ export default function SolutionSection() {
             className="rounded-3xl overflow-hidden shadow-xl shadow-orchid-purple/15 order-1 lg:order-none"
           >
             <img
-              src="/images/solution-warm-connection.webp"
+              src={asset("/images/solution-warm-connection.webp")}
               alt=""
               loading="lazy"
               className="w-full h-64 sm:h-80 lg:h-[360px] object-cover"

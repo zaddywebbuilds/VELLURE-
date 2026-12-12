@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { m } from "framer-motion";
-import { getWhatsAppUrl } from "@/lib/utils";
+import { asset, getWhatsAppUrl, srcSetFor } from "@/lib/utils";
 
 type NetworkInfo = { saveData?: boolean; effectiveType?: string };
 
@@ -118,8 +118,8 @@ export default function HeroSection() {
               {playVideo ? (
                 <video
                   className="w-full h-auto aspect-video object-cover"
-                  src="/video/hero-loop.mp4"
-                  poster="/video/hero-poster.webp"
+                  src={asset("/video/hero-loop.mp4")}
+                  poster={asset("/video/hero-poster-1280w.webp")}
                   autoPlay
                   muted
                   loop
@@ -129,8 +129,8 @@ export default function HeroSection() {
                 />
               ) : (
                 <img
-                  src="/video/hero-poster.webp"
-                  srcSet="/video/hero-poster-640w.webp 640w, /video/hero-poster.webp 1280w"
+                  src={asset("/video/hero-poster-1280w.webp")}
+                  srcSet={srcSetFor("/video/hero-poster", [640, 1280])}
                   sizes="(max-width: 1023px) 100vw, 50vw"
                   alt=""
                   width={1280}

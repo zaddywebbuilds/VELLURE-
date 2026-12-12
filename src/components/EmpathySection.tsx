@@ -1,6 +1,7 @@
 "use client";
 
 import { m } from "framer-motion";
+import { asset, srcSetFor } from "@/lib/utils";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
@@ -61,8 +62,8 @@ export default function EmpathySection() {
           className="mb-14 rounded-3xl overflow-hidden shadow-2xl shadow-black/30 max-w-3xl mx-auto"
         >
           <img
-            src="/images/empathy-01-1280w.webp"
-            srcSet="/images/empathy-01-640w.webp 640w, /images/empathy-01-1280w.webp 1280w"
+            src={asset("/images/empathy-01-1280w.webp")}
+            srcSet={srcSetFor("/images/empathy-01", [640, 1280])}
             sizes="(max-width: 767px) 100vw, 768px"
             alt=""
             loading="lazy"
@@ -139,8 +140,8 @@ export default function EmpathySection() {
         >
           <div className="rounded-2xl overflow-hidden shadow-lg shadow-black/20">
             <img
-              src="/images/empathy-05-1280w.webp"
-              srcSet="/images/empathy-05-640w.webp 640w, /images/empathy-05-1280w.webp 1280w"
+              src={asset("/images/empathy-05-1280w.webp")}
+              srcSet={srcSetFor("/images/empathy-05", [640, 1280])}
               sizes="(max-width: 767px) 50vw, 33vw"
               alt=""
               loading="lazy"
@@ -151,8 +152,8 @@ export default function EmpathySection() {
           </div>
           <div className="rounded-2xl overflow-hidden shadow-lg shadow-black/20">
             <img
-              src="/images/empathy-07-1280w.webp"
-              srcSet="/images/empathy-07-640w.webp 640w, /images/empathy-07-1280w.webp 1280w"
+              src={asset("/images/empathy-07-1280w.webp")}
+              srcSet={srcSetFor("/images/empathy-07", [640, 1280])}
               sizes="(max-width: 767px) 50vw, 33vw"
               alt=""
               loading="lazy"
@@ -163,8 +164,8 @@ export default function EmpathySection() {
           </div>
           <div className="rounded-2xl overflow-hidden shadow-lg shadow-black/20">
             <img
-              src="/images/empathy-09-1280w.webp"
-              srcSet="/images/empathy-09-640w.webp 640w, /images/empathy-09-1280w.webp 1280w"
+              src={asset("/images/empathy-09-1280w.webp")}
+              srcSet={srcSetFor("/images/empathy-09", [640, 1280])}
               sizes="(max-width: 767px) 50vw, 33vw"
               alt=""
               loading="lazy"

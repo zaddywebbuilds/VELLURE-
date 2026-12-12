@@ -2,7 +2,7 @@
 
 import { m } from "framer-motion";
 import { siteConfig } from "@/lib/siteConfig";
-import { getWhatsAppUrl, formatPrice } from "@/lib/utils";
+import { asset, formatPrice, getWhatsAppUrl } from "@/lib/utils";
 
 function InfoRow({ label, value }: { label: string; value: string }) {
   const isPending = value.startsWith("[");
@@ -41,7 +41,7 @@ export default function ProductShowcase() {
                 <div className="absolute inset-0 bg-gradient-to-br from-plushe-pink/30 to-honey-gold/20 rounded-3xl blur-3xl scale-110" />
                 <div className="relative w-72 h-72 md:w-96 md:h-96 rounded-3xl shadow-2xl shadow-plushe-pink/30 overflow-hidden">
                   <img
-                    src="/images/product-plushe-concept.webp"
+                    src={asset("/images/product-plushe-concept.webp")}
                     alt="Concept packaging for the Vellure oral syrup jar"
                     loading="lazy"
                     className="w-full h-full object-cover"
@@ -190,7 +190,7 @@ export default function ProductShowcase() {
                 <div className="absolute inset-0 bg-gradient-to-br from-orchid-purple/30 to-silk-fuchsia/20 rounded-3xl blur-3xl scale-110" />
                 <div className="relative w-72 h-72 md:w-96 md:h-96 rounded-3xl shadow-2xl shadow-orchid-purple/30 overflow-hidden">
                   <img
-                    src="/images/product-silkdrip-concept.webp"
+                    src={asset("/images/product-silkdrip-concept.webp")}
                     alt="Concept packaging for the Vellure oral syrup bottle"
                     loading="lazy"
                     className="w-full h-full object-cover"

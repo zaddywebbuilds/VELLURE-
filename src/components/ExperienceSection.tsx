@@ -1,7 +1,7 @@
 "use client";
 
 import { m } from "framer-motion";
-import { getWhatsAppUrl } from "@/lib/utils";
+import { asset, getWhatsAppUrl } from "@/lib/utils";
 
 const features = [
   {
@@ -117,7 +117,7 @@ export default function ExperienceSection() {
         >
           <div className="w-40 h-40 sm:w-48 sm:h-48 mx-auto rounded-full overflow-hidden shadow-2xl shadow-black/30 border-4 border-white/10 shrink-0">
             <img
-              src="/images/support-private-chat.webp"
+              src={asset("/images/support-private-chat.webp")}
               alt=""
               loading="lazy"
               className="w-full h-full object-cover"

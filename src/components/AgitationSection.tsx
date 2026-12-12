@@ -1,6 +1,7 @@
 "use client";
 
 import { m } from "framer-motion";
+import { asset, srcSetFor } from "@/lib/utils";
 
 const cards = [
   {
@@ -83,8 +84,8 @@ export default function AgitationSection() {
         >
           <div className="rounded-2xl overflow-hidden shadow-md">
             <img
-              src="/images/empathy-02-1280w.webp"
-              srcSet="/images/empathy-02-640w.webp 640w, /images/empathy-02-1280w.webp 1280w"
+              src={asset("/images/empathy-02-1280w.webp")}
+              srcSet={srcSetFor("/images/empathy-02", [640, 1280])}
               sizes="(max-width: 767px) 50vw, 33vw"
               alt=""
               loading="lazy"
@@ -95,8 +96,8 @@ export default function AgitationSection() {
           </div>
           <div className="rounded-2xl overflow-hidden shadow-md">
             <img
-              src="/images/empathy-03-1280w.webp"
-              srcSet="/images/empathy-03-640w.webp 640w, /images/empathy-03-1280w.webp 1280w"
+              src={asset("/images/empathy-03-1280w.webp")}
+              srcSet={srcSetFor("/images/empathy-03", [640, 1280])}
               sizes="(max-width: 767px) 50vw, 33vw"
               alt=""
               loading="lazy"
@@ -123,8 +124,8 @@ export default function AgitationSection() {
                 {/* Card image */}
                 <div className="relative h-48 overflow-hidden">
                   <img
-                    src={`/images/${card.image}-1280w.webp`}
-                    srcSet={`/images/${card.image}-640w.webp 640w, /images/${card.image}-1280w.webp 1280w`}
+                    src={asset(`/images/${card.image}-1280w.webp`)}
+                    srcSet={srcSetFor(`/images/${card.image}`, [640, 1280])}
                     sizes="(max-width: 767px) 100vw, 33vw"
                     alt=""
                     loading="lazy"

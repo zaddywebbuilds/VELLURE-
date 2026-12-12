@@ -2,7 +2,7 @@
 
 import { m } from "framer-motion";
 import { siteConfig } from "@/lib/siteConfig";
-import { getWhatsAppUrl, formatPrice } from "@/lib/utils";
+import { asset, formatPrice, getWhatsAppUrl } from "@/lib/utils";
 
 export default function BundleSection() {
   const { plushe, silkDrip, bundle } = siteConfig.products;
@@ -50,7 +50,7 @@ export default function BundleSection() {
               <div className="text-center">
                 <div className="w-24 h-24 mx-auto rounded-2xl shadow-lg shadow-plushe-pink/20 overflow-hidden mb-4">
                   <img
-                    src="/images/product-plushe-concept.webp"
+                    src={asset("/images/product-plushe-concept.webp")}
                     alt="Concept packaging for the Vellure oral syrup jar"
                     loading="lazy"
                     className="w-full h-full object-cover"
@@ -74,7 +74,7 @@ export default function BundleSection() {
               <div className="text-center">
                 <div className="w-24 h-24 mx-auto rounded-2xl shadow-lg shadow-orchid-purple/20 overflow-hidden mb-4">
                   <img
-                    src="/images/product-silkdrip-concept.webp"
+                    src={asset("/images/product-silkdrip-concept.webp")}
                     alt="Concept packaging for the Vellure oral syrup bottle"
                     loading="lazy"
                     className="w-full h-full object-cover"
