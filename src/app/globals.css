@@ -1,0 +1,186 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --electric-pink: #FF399C;
+  --berry-magenta: #D82D78;
+  --sunset-coral: #FF875D;
+  --honey-gold: #FFC83D;
+  --orchid-purple: #9D42F5;
+  --soft-lilac: #D9B2FF;
+  --deep-plum: #522342;
+  --cream-ivory: #FFF6EE;
+
+  --plushe-pink: #FF6B9D;
+  --plushe-raspberry: #E8457A;
+  --plushe-peach: #FFB088;
+  --plushe-blush: #FFE4D6;
+  --plushe-gold: #FFD700;
+
+  --silk-orchid: #9D42F5;
+  --silk-lilac: #C084FC;
+  --silk-fuchsia: #E040A0;
+  --silk-violet: #4C1D95;
+  --silk-gold: #FFD700;
+
+  --bg-primary: var(--cream-ivory);
+  --bg-dark: var(--deep-plum);
+  --text-primary: #2D1B25;
+  --text-secondary: #6B4A5A;
+  --text-light: #FFF6EE;
+}
+
+@theme inline {
+  --color-electric-pink: #FF399C;
+  --color-berry-magenta: #D82D78;
+  --color-sunset-coral: #FF875D;
+  --color-honey-gold: #FFC83D;
+  --color-orchid-purple: #9D42F5;
+  --color-soft-lilac: #D9B2FF;
+  --color-deep-plum: #522342;
+  --color-cream-ivory: #FFF6EE;
+  --color-plushe-pink: #FF6B9D;
+  --color-plushe-raspberry: #E8457A;
+  --color-plushe-peach: #FFB088;
+  --color-plushe-blush: #FFE4D6;
+  --color-silk-orchid: #9D42F5;
+  --color-silk-lilac: #C084FC;
+  --color-silk-fuchsia: #E040A0;
+  --color-silk-violet: #4C1D95;
+  --color-vellure-text: #2D1B25;
+  --color-vellure-text-secondary: #6B4A5A;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scroll reveals are prerendered at opacity:0. Until React hydrates and
+   MotionProvider adds .hydrated, show that content anyway, so a phone on a
+   slow connection never scrolls into a blank section. */
+html:not(.hydrated) main [style*="opacity"] {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--text-primary);
+  background-color: var(--cream-ivory);
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: rgba(255, 57, 156, 0.2);
+  color: var(--deep-plum);
+}
+
+.wave-divider {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.wave-divider svg {
+  position: relative;
+  display: block;
+  width: calc(100% + 1.3px);
+  height: 60px;
+}
+
+@media (min-width: 768px) {
+  .wave-divider svg {
+    height: 80px;
+  }
+}
+
+.gradient-text-pink {
+  background: linear-gradient(135deg, var(--electric-pink), var(--berry-magenta), var(--sunset-coral));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gradient-text-purple {
+  background: linear-gradient(135deg, var(--orchid-purple), var(--soft-lilac), var(--silk-fuchsia));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+.shimmer {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 200, 61, 0.15) 50%,
+    transparent 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: float 6s ease-in-out 1.5s infinite;
+}
+
+@keyframes blob-move {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  25% { transform: translate(20px, -20px) scale(1.05); }
+  50% { transform: translate(-10px, 15px) scale(0.95); }
+  75% { transform: translate(15px, 10px) scale(1.02); }
+}
+
+.animate-blob {
+  animation: blob-move 12s ease-in-out infinite;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--cream-ivory);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(var(--electric-pink), var(--orchid-purple));
+  border-radius: 999px;
+}
+
+*:focus-visible {
+  outline: 2px solid var(--electric-pink);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
