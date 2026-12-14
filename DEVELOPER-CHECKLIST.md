@@ -13,19 +13,34 @@ Every submitted order is copied to a Google Form, so an order is recorded even
 if the customer never presses send in WhatsApp. Configured in
 `siteConfig.orderCapture`; capture is off while `formUrl` is `null`.
 
-To set it up:
+**Status: connected and tested end to end from the live site.**
 
-1. Create a blank form at <https://forms.new>, titled something like
-   "Vellure orders".
-2. Add six **short answer** questions, in this order and with these exact
-   names: `Full name`, `Phone`, `City`, `Landmark`, `Quantity`, `Subtotal`.
-   Do not mark any of them required; the site validates before posting, and a
-   required question that arrives empty makes Google reject the whole row.
-3. Responses tab, three-dot menu, tick **Get email notifications for new
-   responses**. That is the email alert.
-4. Send the form link. The entry ids are read from the live form and go into
-   `siteConfig.orderCapture.fields`, and `formUrl` becomes the same form URL
-   with `/viewform` replaced by `/formResponse`.
+The form is "Vellure orders". Its questions map to the site like this:
+
+| Form question     | Site field            | Required |
+| ----------------- | --------------------- | -------- |
+| Untitled Question | Full name             | yes      |
+| Number            | Phone number          | yes      |
+| State             | State                 | yes      |
+| LOCAL GOVT NAME   | Local government area | yes      |
+| Nearest Bus Stop  | Nearest bus stop      | no       |
+| Quantity          | Number of sets        | yes      |
+
+Still worth doing:
+
+- [ ] Delete the three test rows: "TEST - please delete", "ZZ TEST ORDER -
+      please delete" and "ZZ LIVE SITE TEST - delete".
+- [ ] Rename the first question from "Untitled Question" to "Full name", so
+      the responses sheet and the alert emails read properly. Changing a
+      question's title does not change its entry id, so nothing breaks.
+- [ ] Confirm email notifications are on: Responses tab, three-dot menu,
+      **Get email notifications for new responses**.
+- [ ] Optional: add a "Subtotal" short answer question if you want the naira
+      total in the alert email. The site can then send it.
+
+If a question is ever added as **required**, the site must send it a value or
+Google rejects the entire submission silently. The site cannot detect that,
+because the post is fire-and-forget. Tell me before adding required fields.
 
 Note that this puts customers' names, phone numbers and the fact that they
 ordered an intimate-wellness product into a Google account. Keep the form and
