@@ -5,20 +5,20 @@ import { asset, srcSetFor } from "@/lib/utils";
 
 const cards = [
   {
-    title: "You start avoiding it.",
-    body: "When you expect it to hurt, you stop looking forward to it. An early night, a headache, a sudden interest in finishing the dishes. Not because you stopped wanting him, but because your body learned to brace itself.",
+    title: "You start dodging it.",
+    body: "You turn in early. You stay up late. You become very busy at exactly the wrong moment. You are not rejecting him, you are protecting yourself from something you cannot yet explain, and you hate that it has come to this.",
     gradient: "from-electric-pink to-berry-magenta",
     image: "empathy-06",
   },
   {
-    title: "He reads it as rejection.",
-    body: "He does not know about the discomfort because you have not found the words. All he sees is that you keep turning away. So he stops reaching out, and now there are two people in the bed feeling unwanted.",
+    title: "He hears it as no.",
+    body: "He cannot see the discomfort. He only sees you turning away, again. So he stops asking, because being refused wears a man down too. Now neither of you reaches, and neither of you says why.",
     gradient: "from-orchid-purple to-silk-fuchsia",
     image: "empathy-08",
   },
   {
-    title: "It wears you out.",
-    body: "Managing something you cannot explain is tiring. You carry it to work, into the kitchen, into every quiet evening. And the longer it goes unspoken, the harder it becomes to raise at all.",
+    title: "You carry it everywhere.",
+    body: "It follows you to work, into the kitchen, into every quiet evening. Managing something you cannot name is exhausting, and the longer it goes unsaid, the bigger the conversation becomes and the less you want to start it.",
     gradient: "from-sunset-coral to-honey-gold",
     image: "empathy-04",
   },
@@ -57,7 +57,7 @@ export default function AgitationSection() {
             transition={{ duration: 0.7 }}
             className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-deep-plum leading-tight mb-6"
           >
-            The quiet distance nobody planned for.
+            Two people in one bed, both feeling alone.
           </m.h2>
 
           <m.p
@@ -67,9 +67,9 @@ export default function AgitationSection() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-vellure-text-secondary text-lg md:text-xl max-w-2xl mx-auto leading-relaxed"
           >
-            Discomfort rarely stays in the bedroom. It works its way into how
-            you talk to each other, how often you reach out, and what each of
-            you quietly assumes the other is thinking.
+            This never stays in the bedroom. It leaks into how you greet each
+            other, who reaches first, and the stories each of you tells
+            yourself in the dark about what the other one is thinking.
           </m.p>
         </div>
 

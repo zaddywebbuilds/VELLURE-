@@ -46,9 +46,9 @@ export default function FinalCTASection() {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="font-display text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6"
         >
-          You do not have to keep{" "}
+          You have waited long enough to feel{" "}
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-honey-gold to-sunset-coral">
-            wondering about it.
+            like yourself again.
           </span>
         </m.h2>
 
@@ -59,9 +59,11 @@ export default function FinalCTASection() {
           transition={{ duration: 0.7, delay: 0.35 }}
           className="text-white/80 text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed"
         >
-          The set is ₦25,000 and contains both Plushé and Silk Drip. Fill in
-          the short form and we will call you to confirm your total and
-          delivery before you pay anything.
+          You have carried this quietly for long enough, and you do not owe
+          anybody an explanation to look into your options. The set is
+          ₦25,000 and contains both Plushé and Silk Drip. Fill in the short
+          form and we will call you to confirm your total and delivery before
+          you pay anything.
         </m.p>
 
         <m.div

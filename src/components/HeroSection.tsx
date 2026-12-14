@@ -63,9 +63,9 @@ export default function HeroSection() {
               transition={{ duration: 0.8, delay: 0.15 }}
               className="font-display text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-[1.15] mb-6"
             >
-              When intimacy doesn&apos;t feel the way you want it to,{" "}
+              You used to want it. Now you&apos;re{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-honey-gold via-sunset-coral to-electric-pink">
-                it&apos;s okay to ask questions.
+                counting the minutes.
               </span>
             </m.h1>
 
@@ -75,9 +75,10 @@ export default function HeroSection() {
               transition={{ duration: 0.7, delay: 0.35 }}
               className="text-white/85 text-lg md:text-xl max-w-xl mx-auto lg:mx-0 mb-8 leading-relaxed"
             >
-              Dryness, discomfort and changes in how your body responds can be
-              hard to talk about. You deserve to understand your options and
-              feel confident making your own decisions.
+              It is not that you stopped wanting him. Your body started
+              bracing itself, and you have not found the words to say so.
+              Dryness and discomfort are hard enough without having to explain
+              them to anybody.
             </m.p>
 
             <m.p

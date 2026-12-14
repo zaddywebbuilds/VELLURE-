@@ -56,7 +56,7 @@ export default function SolutionSection() {
             viewport={{ once: true }}
             className="text-orchid-purple text-sm font-semibold tracking-[0.25em] uppercase mb-4"
           >
-            The Solution
+            What You Actually Want
           </m.p>
 
           <m.h2
@@ -66,7 +66,7 @@ export default function SolutionSection() {
             transition={{ duration: 0.7 }}
             className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-deep-plum leading-tight mb-4"
           >
-            You deserve a straight answer.
+            Imagine not bracing.
           </m.h2>
 
           <m.p
@@ -76,7 +76,7 @@ export default function SolutionSection() {
             transition={{ duration: 0.6, delay: 0.15 }}
             className="font-display text-xl md:text-2xl italic text-vellure-text-secondary max-w-2xl mx-auto"
           >
-            &ldquo;Two products. Plain descriptions. No miracle talk.&rdquo;
+            &ldquo;Not fireworks. Just wanting to be reached for, and reaching back.&rdquo;
           </m.p>
         </div>
 
@@ -104,14 +104,15 @@ export default function SolutionSection() {
             className="text-center lg:text-left"
           >
             <p className="text-vellure-text-secondary text-lg leading-relaxed mb-4">
-              Vellure makes two oral syrups, Plushé and Silk Drip. Both are
-              swallowed. Neither is a cream, a gel or a lubricant, and nothing
-              is applied to your body.
+              Not performing. Not counting minutes. Just an evening where you
+              are not managing anything, and your body is not somewhere you
+              have to negotiate with first.
             </p>
             <p className="text-vellure-text-secondary text-lg leading-relaxed">
-              We will tell you what each one is for in plain words, what it
-              costs, and what we have not confirmed yet. Then you decide. That
-              is the whole offer.
+              That is what Vellure is for. Two oral syrups, Plushé and Silk
+              Drip, both swallowed, neither applied to your body. We will tell
+              you plainly what each is offered for, what it costs, and what we
+              have not confirmed yet. Then you decide.
             </p>
           </m.div>
         </div>

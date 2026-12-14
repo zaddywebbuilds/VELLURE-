@@ -38,7 +38,7 @@ export default function EmpathySection() {
             custom={1}
             className="font-display text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-4"
           >
-            Some things are harder to say out loud.
+            Nobody warned you it could change.
           </m.h2>
 
           <m.p
@@ -49,7 +49,7 @@ export default function EmpathySection() {
             custom={2}
             className="text-white/70 text-xl md:text-2xl font-display italic"
           >
-            Especially when they are about your own body.
+            And nobody gave you anywhere safe to say so.
           </m.p>
         </div>
 
@@ -82,10 +82,10 @@ export default function EmpathySection() {
             custom={3}
             className="text-white/85 text-lg md:text-xl leading-relaxed"
           >
-            Maybe intimacy has started to feel uncomfortable, and dryness turns
-            something that should be close into something you brace yourself
-            for. Maybe you have caught yourself counting how long it will last
-            instead of enjoying it.
+            It starts small. A wince you hope he did not catch. Lying there
+            doing sums in your head, wondering how long this will take,
+            waiting for a moment you used to look forward to. You smile after.
+            You say nothing.
           </m.p>
 
           <m.p
@@ -96,10 +96,10 @@ export default function EmpathySection() {
             custom={4}
             className="text-white/85 text-lg md:text-xl leading-relaxed"
           >
-            Maybe your body simply does not respond the way it used to, and no
-            one warned you that this could happen. Not after childbirth, not
-            with stress, not with the ordinary business of being tired for
-            months at a time.
+            Then it becomes a routine. You go to bed before him. You find one
+            more thing to finish in the kitchen. Not because you stopped
+            loving him, but because your body learned to expect discomfort and
+            started getting ready for it before you even touched.
           </m.p>
 
           <m.p
@@ -110,10 +110,11 @@ export default function EmpathySection() {
             custom={5}
             className="text-white/85 text-lg md:text-xl leading-relaxed"
           >
-            Maybe you have wanted to explain it to your partner and could not
-            find the opening. How do you start that conversation over dinner?
-            So you say nothing, and the silence settles in and makes itself
-            comfortable.
+            And you have wanted to explain it. You have rehearsed it. But how
+            do you raise that over dinner, or with the children in the next
+            room, without it sounding like an accusation? So the words stay
+            in your mouth, and the quiet grows comfortable, and it gets harder
+            to say anything at all.
           </m.p>
 
           <m.p
@@ -124,9 +125,9 @@ export default function EmpathySection() {
             custom={6}
             className="text-white/85 text-lg md:text-xl leading-relaxed"
           >
-            And maybe you have gone looking for something that might help, only
-            to meet product after product shouting big promises with nothing
-            behind them. No straight answers. Just noise.
+            Here is the part that actually hurts: you still want to want it.
+            You remember reaching for him without thinking. You are not asking
+            to be fixed. You are asking to feel like yourself again.
           </m.p>
         </div>
 
@@ -184,8 +185,8 @@ export default function EmpathySection() {
           custom={7}
           className="mt-6 text-xl md:text-2xl font-display font-semibold text-honey-gold leading-relaxed text-center max-w-4xl mx-auto"
         >
-          &ldquo;None of this makes you broken. It makes you a woman with a
-          question nobody gave you a safe place to ask.&rdquo;
+          &ldquo;Nothing about this makes you less of a woman. Bodies change.
+          You are allowed to ask what your options are.&rdquo;
         </m.p>
       </div>
     </section>
