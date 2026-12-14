@@ -138,15 +138,18 @@ export const siteConfig = {
   // See DEVELOPER-CHECKLIST.md for how to fill this in.
   orderCapture: {
     // The form's POST endpoint, ending /formResponse. null disables capture.
-    formUrl: null as string | null,
-    // The entry id for each question, e.g. "entry.1234567890".
+    formUrl:
+      "https://docs.google.com/forms/d/e/1FAIpQLScLFbTuXtuG0Fa0yCG8Kzgru0bhhvyCdW5WMsnuDok6B8hF6Q/formResponse",
+    // Entry ids read from the live form. Every question except the bus stop
+    // is required there, so each of these must always be sent a value or
+    // Google rejects the whole submission.
     fields: {
-      fullName: "",
-      phone: "",
-      city: "",
-      landmark: "",
-      quantity: "",
-      subtotal: "",
+      fullName: "entry.530391632",
+      phone: "entry.322672008",
+      state: "entry.770613411",
+      lga: "entry.1980747320",
+      landmark: "entry.581868222",
+      quantity: "entry.819093754",
     },
   },
 

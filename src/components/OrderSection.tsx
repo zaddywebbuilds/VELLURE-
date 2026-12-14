@@ -11,7 +11,7 @@ import {
 } from "@/lib/utils";
 
 type Errors = Partial<
-  Record<"fullName" | "phone" | "city" | "landmark", string>
+  Record<"fullName" | "phone" | "state" | "lga" | "landmark", string>
 >;
 
 const SET = siteConfig.products.set;
@@ -25,7 +25,8 @@ function isValidNigerianPhone(raw: string): boolean {
 export default function OrderSection() {
   const [fullName, setFullName] = useState("");
   const [phone, setPhone] = useState("");
-  const [city, setCity] = useState("");
+  const [state, setState] = useState("");
+  const [lga, setLga] = useState("");
   const [landmark, setLandmark] = useState("");
   const [quantity, setQuantity] = useState(1);
   const [errors, setErrors] = useState<Errors>({});
@@ -48,10 +49,11 @@ export default function OrderSection() {
     };
     add(cfg.fields.fullName, fullName.trim());
     add(cfg.fields.phone, phone.trim());
-    add(cfg.fields.city, city.trim());
+    add(cfg.fields.state, state.trim());
+    add(cfg.fields.lga, lga.trim());
     add(cfg.fields.landmark, landmark.trim());
     add(cfg.fields.quantity, String(quantity));
-    add(cfg.fields.subtotal, formatPrice(subtotal));
+
 
     try {
       // sendBeacon survives the tab navigating to WhatsApp.
@@ -74,7 +76,9 @@ export default function OrderSection() {
     if (!phone.trim()) next.phone = "Please enter your phone number.";
     else if (!isValidNigerianPhone(phone))
       next.phone = "Enter a Nigerian number, like 0803 123 4567.";
-    if (!city.trim()) next.city = "Please enter your city.";
+    if (!state.trim()) next.state = "Please enter your state.";
+    if (!lga.trim())
+      next.lga = "Please enter your local government area.";
     if (!landmark.trim())
       next.landmark = "Please enter your nearest bus stop or landmark.";
     return next;
@@ -86,7 +90,8 @@ export default function OrderSection() {
       "",
       `Customer Name: ${fullName.trim()}`,
       `Phone Number: ${phone.trim()}`,
-      `City: ${city.trim()}`,
+      `State: ${state.trim()}`,
+      `Local Govt: ${lga.trim()}`,
       `Nearest Bus Stop: ${landmark.trim()}`,
       "",
       `Product: ${SET.name} (${SET.contents})`,
@@ -238,13 +243,23 @@ export default function OrderSection() {
                 className={inputClass}
               />
               <Field
-                id="city"
-                label="City"
-                value={city}
-                onChange={setCity}
-                error={errors.city}
-                autoComplete="address-level2"
+                id="state"
+                label="State"
+                value={state}
+                onChange={setState}
+                error={errors.state}
+                autoComplete="address-level1"
                 placeholder="Lagos"
+                className={inputClass}
+              />
+              <Field
+                id="lga"
+                label="Local government area"
+                value={lga}
+                onChange={setLga}
+                error={errors.lga}
+                autoComplete="address-level2"
+                placeholder="Ikeja"
                 className={inputClass}
               />
               <Field
