@@ -12,14 +12,14 @@ const steps = [
   },
   {
     num: "02",
-    title: "Send on WhatsApp",
-    text: "Tapping Place Order opens WhatsApp with your order already written out. Press send and it reaches us.",
+    title: "Place the order",
+    text: "Tap Place Order. Your details reach us straight away, so there is nothing else for you to send.",
     gradient: "from-electric-pink to-berry-magenta",
   },
   {
     num: "03",
-    title: "We confirm",
-    text: "We reply with your total and the delivery fee for your area. Nothing is final until you have agreed it.",
+    title: "We call you",
+    text: "We ring the number you gave with your total and the delivery fee for your area. Nothing is final until you agree it.",
     gradient: "from-orchid-purple to-silk-fuchsia",
   },
 ];
@@ -114,11 +114,11 @@ export default function HowToOrderSection() {
               </li>
               <li>
                 <strong className="text-deep-plum">Delivery fee:</strong> quoted
-                for your area on WhatsApp before you pay.
+                for your area when we call, before you pay.
               </li>
               <li>
                 <strong className="text-deep-plum">Confirmation:</strong> your
-                order is only confirmed once we reply to your WhatsApp message.
+                order is confirmed once we have spoken to you.
               </li>
             </ul>
           </div>

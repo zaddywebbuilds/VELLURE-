@@ -116,9 +116,9 @@ export const siteConfig = {
   },
 
   delivery: {
-    // Nothing here is invented. The fee is quoted per order on WhatsApp.
+    // Nothing here is invented. The fee is quoted per order when we call.
     areas: "Nationwide delivery across Nigeria",
-    feeNote: "Delivery fee is confirmed with you on WhatsApp before you pay.",
+    feeNote: "Delivery fee is confirmed with you by phone before you pay.",
     packaging:
       "Orders are sent in plain, unmarked packaging with no product names on the outside.",
     timeframe: null as string | null,
@@ -127,7 +127,7 @@ export const siteConfig = {
   order: {
     heading: "Place your order",
     subheading:
-      "Fill in your details and we will confirm your total and delivery on WhatsApp.",
+      "Fill in your details and we will call you to confirm your total and arrange delivery.",
     // The order form opens WhatsApp with this at the top of the message.
     messageTitle: "NEW VELLURE ORDER",
   },

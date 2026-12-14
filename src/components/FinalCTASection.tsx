@@ -60,8 +60,8 @@ export default function FinalCTASection() {
           className="text-white/80 text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed"
         >
           The set is ₦25,000 and contains both Plushé and Silk Drip. Fill in
-          the short form and we will confirm your total and delivery on
-          WhatsApp before you pay anything.
+          the short form and we will call you to confirm your total and
+          delivery before you pay anything.
         </m.p>
 
         <m.div

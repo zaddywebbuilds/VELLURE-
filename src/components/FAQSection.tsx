@@ -7,7 +7,7 @@ import { asset } from "@/lib/utils";
 const faqs = [
   {
     q: "How do I order?",
-    a: "Fill in the order form on this page. Choose Plushé, Silk Drip or both, set your quantity, and enter your name, phone number, city and nearest bus stop. Tapping Place Order opens WhatsApp with your order already written out. Send that message and we take it from there.",
+    a: "Fill in the order form on this page. Set how many sets you want, then enter your name, phone number, state, local government area and nearest bus stop. Tap Place Order and your details reach us straight away. There is nothing else for you to send.",
   },
   {
     q: "How much does it cost?",
@@ -15,7 +15,7 @@ const faqs = [
   },
   {
     q: "When do I pay?",
-    a: "Not at the point of filling the form. You send your order on WhatsApp, we reply with your total and the delivery fee, and payment is arranged after you have agreed it.",
+    a: "Not when you fill the form. We call you with your total and the delivery fee for your area, and payment is arranged after you have agreed it.",
   },
   {
     q: "What is the difference between Plushé and Silk Drip?",

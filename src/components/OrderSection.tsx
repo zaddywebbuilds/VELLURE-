@@ -292,7 +292,7 @@ export default function OrderSection() {
                 <div className="flex justify-between gap-4">
                   <dt className="text-vellure-text-secondary">Delivery</dt>
                   <dd className="text-vellure-text-secondary italic">
-                    Confirmed on WhatsApp
+                    Confirmed when we call
                   </dd>
                 </div>
               </dl>
@@ -326,9 +326,9 @@ export default function OrderSection() {
             </button>
 
             <p className="text-xs text-center text-vellure-text-secondary leading-relaxed">
-              Tapping Place Order opens WhatsApp with your details filled in.
-              Your order is only received once you send that message and we
-              confirm it.
+              We will call you on the number you give above to confirm your
+              total and the delivery fee for your area. Nothing is paid until
+              you have agreed it.
             </p>
 
             <div className="flex items-center gap-4 pt-1">
