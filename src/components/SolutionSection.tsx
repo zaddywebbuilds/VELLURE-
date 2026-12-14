@@ -66,7 +66,7 @@ export default function SolutionSection() {
             transition={{ duration: 0.7 }}
             className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-deep-plum leading-tight mb-4"
           >
-            Imagine not bracing.
+            Now imagine not bracing.
           </m.h2>
 
           <m.p
@@ -76,7 +76,7 @@ export default function SolutionSection() {
             transition={{ duration: 0.6, delay: 0.15 }}
             className="font-display text-xl md:text-2xl italic text-vellure-text-secondary max-w-2xl mx-auto"
           >
-            &ldquo;Not fireworks. Just wanting to be reached for, and reaching back.&rdquo;
+            &ldquo;Not performing. Not enduring. Reaching back, because you want to.&rdquo;
           </m.p>
         </div>
 
@@ -104,9 +104,10 @@ export default function SolutionSection() {
             className="text-center lg:text-left"
           >
             <p className="text-vellure-text-secondary text-lg leading-relaxed mb-4">
-              Not performing. Not counting minutes. Just an evening where you
-              are not managing anything, and your body is not somewhere you
-              have to negotiate with first.
+              An evening where you are not managing anything. Where you are
+              not somewhere else in your head, counting. Where your body is
+              not a thing you have to negotiate with before he can touch you,
+              and afterwards you are not relieved, you are close to him.
             </p>
             <p className="text-vellure-text-secondary text-lg leading-relaxed">
               That is what Vellure is for. Two oral syrups, Plushé and Silk

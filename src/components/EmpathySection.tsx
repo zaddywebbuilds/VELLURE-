@@ -82,10 +82,10 @@ export default function EmpathySection() {
             custom={3}
             className="text-white/85 text-lg md:text-xl leading-relaxed"
           >
-            It starts small. A wince you hope he did not catch. Lying there
-            doing sums in your head, wondering how long this will take,
-            waiting for a moment you used to look forward to. You smile after.
-            You say nothing.
+            It starts small. The wince you turn into a smile. Lying there
+            doing sums in your head, willing it to be over, performing a
+            version of yourself so he does not ask what is wrong. Then you
+            hold him after and say nothing, because what would you even say.
           </m.p>
 
           <m.p
@@ -125,9 +125,10 @@ export default function EmpathySection() {
             custom={6}
             className="text-white/85 text-lg md:text-xl leading-relaxed"
           >
-            Here is the part that actually hurts: you still want to want it.
-            You remember reaching for him without thinking. You are not asking
-            to be fixed. You are asking to feel like yourself again.
+            And here is the part nobody sees. You are not cold. You still want
+            to want it. You remember being the woman who reached for him
+            without thinking, who did not have to prepare, and some nights you
+            grieve her. You are not asking to be fixed. You want yourself back.
           </m.p>
         </div>
 

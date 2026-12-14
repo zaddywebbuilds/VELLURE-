@@ -6,19 +6,19 @@ import { asset, srcSetFor } from "@/lib/utils";
 const cards = [
   {
     title: "You start dodging it.",
-    body: "You turn in early. You stay up late. You become very busy at exactly the wrong moment. You are not rejecting him, you are protecting yourself from something you cannot yet explain, and you hate that it has come to this.",
+    body: "You turn in early. You stay up late. You become very busy at exactly the wrong moment. You are not rejecting him, you are bracing against something you cannot explain, and you hate that you have become a woman who hides from her own husband.",
     gradient: "from-electric-pink to-berry-magenta",
     image: "empathy-06",
   },
   {
     title: "He hears it as no.",
-    body: "He cannot see the discomfort. He only sees you turning away, again. So he stops asking, because being refused wears a man down too. Now neither of you reaches, and neither of you says why.",
+    body: "He cannot see the discomfort. He only sees you turning away, again. So he stops asking, because being refused wears a man down too. Now you both lie there awake, wanting the same thing, and neither of you says a word.",
     gradient: "from-orchid-purple to-silk-fuchsia",
     image: "empathy-08",
   },
   {
     title: "You carry it everywhere.",
-    body: "It follows you to work, into the kitchen, into every quiet evening. Managing something you cannot name is exhausting, and the longer it goes unsaid, the bigger the conversation becomes and the less you want to start it.",
+    body: "It follows you to work, into the kitchen, into every quiet evening. Carrying something you cannot name is exhausting, and every month it goes unsaid the conversation gets heavier, until starting it feels harder than living with it.",
     gradient: "from-sunset-coral to-honey-gold",
     image: "empathy-04",
   },
@@ -57,7 +57,7 @@ export default function AgitationSection() {
             transition={{ duration: 0.7 }}
             className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-deep-plum leading-tight mb-6"
           >
-            Two people in one bed, both feeling alone.
+            The loneliest place is beside him.
           </m.h2>
 
           <m.p
@@ -67,9 +67,10 @@ export default function AgitationSection() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-vellure-text-secondary text-lg md:text-xl max-w-2xl mx-auto leading-relaxed"
           >
-            This never stays in the bedroom. It leaks into how you greet each
-            other, who reaches first, and the stories each of you tells
-            yourself in the dark about what the other one is thinking.
+            This never stays in the bedroom. It gets into how you greet each
+            other, who reaches first, how long the room stays quiet. And late
+            at night the thought arrives that you cannot say to anyone: what
+            if this is just how it is now. What if this is the rest of it.
           </m.p>
         </div>
 

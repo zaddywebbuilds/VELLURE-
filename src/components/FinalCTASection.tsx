@@ -59,11 +59,11 @@ export default function FinalCTASection() {
           transition={{ duration: 0.7, delay: 0.35 }}
           className="text-white/80 text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed"
         >
-          You have carried this quietly for long enough, and you do not owe
-          anybody an explanation to look into your options. The set is
-          ₦25,000 and contains both Plushé and Silk Drip. Fill in the short
-          form and we will call you to confirm your total and delivery before
-          you pay anything.
+          You have carried this quietly for months, maybe years, and you do
+          not owe anybody an explanation to look into your options. Nobody
+          needs to know but you. The set is ₦25,000 and contains both Plushé
+          and Silk Drip. Fill in the short form and we will call you to
+          confirm your total and delivery before you pay anything.
         </m.p>
 
         <m.div

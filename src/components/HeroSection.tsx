@@ -76,9 +76,8 @@ export default function HeroSection() {
               className="text-white/85 text-lg md:text-xl max-w-xl mx-auto lg:mx-0 mb-8 leading-relaxed"
             >
               It is not that you stopped wanting him. Your body started
-              bracing itself, and you have not found the words to say so.
-              Dryness and discomfort are hard enough without having to explain
-              them to anybody.
+              bracing itself, and you have never found the words. So you
+              pretend, and hope he cannot tell, and carry it alone.
             </m.p>
 
             <m.p
