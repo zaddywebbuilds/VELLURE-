@@ -7,6 +7,31 @@ plausible-sounding text. Where a fact is missing, the site leaves it out
 rather than guessing. Most of these live in `src/lib/siteConfig.ts` as
 `null` values, which the components skip when rendering.
 
+## Google Form order capture
+
+Every submitted order is copied to a Google Form, so an order is recorded even
+if the customer never presses send in WhatsApp. Configured in
+`siteConfig.orderCapture`; capture is off while `formUrl` is `null`.
+
+To set it up:
+
+1. Create a blank form at <https://forms.new>, titled something like
+   "Vellure orders".
+2. Add six **short answer** questions, in this order and with these exact
+   names: `Full name`, `Phone`, `City`, `Landmark`, `Quantity`, `Subtotal`.
+   Do not mark any of them required; the site validates before posting, and a
+   required question that arrives empty makes Google reject the whole row.
+3. Responses tab, three-dot menu, tick **Get email notifications for new
+   responses**. That is the email alert.
+4. Send the form link. The entry ids are read from the live form and go into
+   `siteConfig.orderCapture.fields`, and `formUrl` becomes the same form URL
+   with `/viewform` replaced by `/formResponse`.
+
+Note that this puts customers' names, phone numbers and the fact that they
+ordered an intimate-wellness product into a Google account. Keep the form and
+its responses sheet private, and do not share the sheet more widely than
+needed.
+
 ## Blocking: the order flow does not work until this is set
 
 - [ ] **Business WhatsApp number.** `WHATSAPP_NUMBER` at the top of

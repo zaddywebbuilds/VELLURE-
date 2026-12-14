@@ -30,8 +30,43 @@ export default function OrderSection() {
   const [quantity, setQuantity] = useState(1);
   const [errors, setErrors] = useState<Errors>({});
   const [blocked, setBlocked] = useState(false);
+  const [captured, setCaptured] = useState(false);
 
   const subtotal = quantity * SET.price;
+
+  // Copies the order to the Google Form so it is recorded even if the
+  // customer never presses send in WhatsApp. Fire-and-forget by design:
+  // Google answers with an opaque response, and a failure here must never
+  // stop the customer continuing.
+  function captureOrder(): boolean {
+    const cfg = siteConfig.orderCapture;
+    if (!cfg.formUrl) return false;
+
+    const body = new FormData();
+    const add = (key: string, value: string) => {
+      if (key) body.append(key, value);
+    };
+    add(cfg.fields.fullName, fullName.trim());
+    add(cfg.fields.phone, phone.trim());
+    add(cfg.fields.city, city.trim());
+    add(cfg.fields.landmark, landmark.trim());
+    add(cfg.fields.quantity, String(quantity));
+    add(cfg.fields.subtotal, formatPrice(subtotal));
+
+    try {
+      // sendBeacon survives the tab navigating to WhatsApp.
+      if (navigator.sendBeacon?.(cfg.formUrl, body)) return true;
+      void fetch(cfg.formUrl, {
+        method: "POST",
+        mode: "no-cors",
+        body,
+        keepalive: true,
+      }).catch(() => {});
+      return true;
+    } catch {
+      return false;
+    }
+  }
 
   function validate(): Errors {
     const next: Errors = {};
@@ -75,13 +110,22 @@ export default function OrderSection() {
         ?.scrollIntoView({ behavior: "smooth", block: "center" });
       return;
     }
-    // Sending to the placeholder number would open an empty chat with a
-    // stranger, so the order is held until a real number is configured.
-    if (!isWhatsAppConfigured) {
-      setBlocked(true);
+    // Record the order first, so it reaches the business even if the
+    // customer closes WhatsApp without sending.
+    const recorded = captureOrder();
+
+    if (isWhatsAppConfigured) {
+      window.open(
+        getWhatsAppUrl(buildMessage()),
+        "_blank",
+        "noopener,noreferrer"
+      );
       return;
     }
-    window.open(getWhatsAppUrl(buildMessage()), "_blank", "noopener,noreferrer");
+    // No WhatsApp number yet. If the order was recorded the customer is
+    // genuinely done; otherwise nothing reached anyone and we must say so.
+    if (recorded) setCaptured(true);
+    else setBlocked(true);
   }
 
   const inputClass =
@@ -238,6 +282,16 @@ export default function OrderSection() {
                 </div>
               </dl>
             </div>
+
+            {captured && (
+              <div className="rounded-2xl border border-green-500/30 bg-green-500/10 p-4">
+                <p className="text-sm text-deep-plum leading-relaxed">
+                  <strong>Order received.</strong> We have your details and
+                  will call you on {phone.trim()} to confirm your total and
+                  arrange delivery.
+                </p>
+              </div>
+            )}
 
             {blocked && (
               <div className="rounded-2xl border border-honey-gold/40 bg-honey-gold/10 p-4">

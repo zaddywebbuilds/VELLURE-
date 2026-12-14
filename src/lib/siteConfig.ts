@@ -132,6 +132,24 @@ export const siteConfig = {
     messageTitle: "NEW VELLURE ORDER",
   },
 
+  // Every submitted order is copied to a Google Form, so an order is recorded
+  // even if the customer never presses send in WhatsApp. Turn email alerts on
+  // in the Form: Responses tab, three-dot menu, "Get email notifications".
+  // See DEVELOPER-CHECKLIST.md for how to fill this in.
+  orderCapture: {
+    // The form's POST endpoint, ending /formResponse. null disables capture.
+    formUrl: null as string | null,
+    // The entry id for each question, e.g. "entry.1234567890".
+    fields: {
+      fullName: "",
+      phone: "",
+      city: "",
+      landmark: "",
+      quantity: "",
+      subtotal: "",
+    },
+  },
+
   testimonials: [] as Array<{
     name: string;
     location?: string;
