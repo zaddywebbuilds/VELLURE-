@@ -9,6 +9,7 @@ import {
   getWhatsAppUrl,
   isWhatsAppConfigured,
 } from "@/lib/utils";
+import { trackOrderPlaced } from "@/lib/pixel";
 
 type Errors = Partial<
   Record<"fullName" | "phone" | "state" | "lga" | "landmark", string>
@@ -118,6 +119,7 @@ export default function OrderSection() {
     // Record the order first, so it reaches the business even if the
     // customer closes WhatsApp without sending.
     const recorded = captureOrder();
+    trackOrderPlaced(SET.price * quantity, quantity);
 
     if (isWhatsAppConfigured) {
       window.open(
