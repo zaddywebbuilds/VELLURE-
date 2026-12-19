@@ -36,11 +36,22 @@ export default function TestimonialsSection() {
               </p>
 
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-full bg-gradient-to-br from-electric-pink to-orchid-purple flex items-center justify-center">
-                  <span className="text-white text-sm font-bold">
-                    {t.name.charAt(0)}
-                  </span>
-                </div>
+                {t.photo ? (
+                  <img
+                    src={t.photo}
+                    alt=""
+                    width={40}
+                    height={40}
+                    className="w-10 h-10 rounded-full object-cover"
+                    loading="lazy"
+                  />
+                ) : (
+                  <div className="w-10 h-10 rounded-full bg-gradient-to-br from-electric-pink to-orchid-purple flex items-center justify-center">
+                    <span className="text-white text-sm font-bold">
+                      {t.name.charAt(0)}
+                    </span>
+                  </div>
+                )}
                 <div>
                   <p className="text-deep-plum font-semibold text-sm">{t.name}</p>
                   {t.location && (

@@ -48,6 +48,10 @@ export const siteConfig = {
     instagram: "https://instagram.com/vellure.ng",
     instagramHandle: "@vellure.ng",
     email: "hello@vellure.ng",
+    // Business registration details. Leave empty until supplied.
+    businessName: "" as string,
+    businessAddress: "" as string,
+    businessPhone: "" as string,
   },
 
   announcement: {
@@ -112,6 +116,9 @@ export const siteConfig = {
       contents: "One Plushé jar and one Silk Drip bottle",
       description:
         "Plushé and Silk Drip come together as one set. They are packaged as a pair for convenience, not as a combined course. Taking both is not advised unless a pharmacist or doctor who knows your health has told you it is suitable for you.",
+      // If set, this replaces the standard taking-both advice paragraph above.
+      // Supply the text when the business has reviewed it with a pharmacist.
+      setAdviceNote: "" as string,
     },
   },
 
@@ -122,6 +129,20 @@ export const siteConfig = {
     packaging:
       "Orders are sent in plain, unmarked packaging with no product names on the outside.",
     timeframe: null as string | null,
+    // e.g. "Lagos ₦2,000 • Other states ₦3,000". Leave empty to show the
+    // default "Confirmed when we call" text in the order summary.
+    deliveryRangeText: "" as string,
+    // Set true when pay-on-delivery is available. Shows a badge near the
+    // submit button and updates the "When do I pay?" FAQ answer.
+    payOnDelivery: false,
+  },
+
+  // Regulatory and product facts. Leave empty until the business supplies them.
+  // Nothing on the site may be invented.
+  compliance: {
+    nafdacNumber: "" as string,
+    ingredients: "" as string,
+    dosageText: "" as string,
   },
 
   order: {
@@ -157,8 +178,7 @@ export const siteConfig = {
     name: string;
     location?: string;
     text: string;
-    product: "plushe" | "silkdrip" | "both";
-    verified: boolean;
+    photo?: string;
   }>,
   // Hidden while empty. Only add real, verified customer feedback.
 };

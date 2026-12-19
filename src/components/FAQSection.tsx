@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { m, AnimatePresence } from "framer-motion";
 import { asset } from "@/lib/utils";
+import { siteConfig } from "@/lib/siteConfig";
 
 const faqs = [
   {
@@ -15,7 +16,9 @@ const faqs = [
   },
   {
     q: "When do I pay?",
-    a: "Not when you fill the form. We call you with your total and the delivery fee for your area, and payment is arranged after you have agreed it.",
+    a: siteConfig.delivery.payOnDelivery
+      ? "Pay on delivery when your order arrives. We confirm your total and delivery fee by phone before dispatch, and you pay the rider or agent at the door."
+      : "Not when you fill the form. We call you with your total and the delivery fee for your area, and payment is arranged after you have agreed it.",
   },
   {
     q: "What is the difference between Plushé and Silk Drip?",

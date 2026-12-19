@@ -24,6 +24,7 @@ export default function HeroSection() {
       net?.saveData === true ||
       (net?.effectiveType ? /2g|3g/.test(net.effectiveType) : false);
 
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- intentional once-on-mount device check
     if (wideEnough && !reducedMotion && !slowNetwork) setPlayVideo(true);
   }, []);
 
@@ -110,6 +111,15 @@ export default function HeroSection() {
                 See both products
               </a>
             </m.div>
+
+            <m.p
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ duration: 0.6, delay: 0.65 }}
+              className="text-white/50 text-sm text-center lg:text-left"
+            >
+              {siteConfig.delivery.packaging}
+            </m.p>
           </div>
 
           {/* Right: Hero video */}

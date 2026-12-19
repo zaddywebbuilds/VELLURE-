@@ -138,7 +138,21 @@ export default function Footer() {
 
         {/* Bottom bar */}
         <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-white/40">
-          <p>&copy; {new Date().getFullYear()} {siteConfig.brand.name}. All rights reserved.</p>
+          <div className="flex flex-col gap-1 items-center md:items-start">
+            <p>&copy; {new Date().getFullYear()} {siteConfig.brand.name}. All rights reserved.</p>
+            {siteConfig.compliance.nafdacNumber && (
+              <p className="text-xs">NAFDAC reg. no. {siteConfig.compliance.nafdacNumber}</p>
+            )}
+            {siteConfig.contact.businessName && (
+              <p className="text-xs">{siteConfig.contact.businessName}</p>
+            )}
+            {siteConfig.contact.businessAddress && (
+              <p className="text-xs">{siteConfig.contact.businessAddress}</p>
+            )}
+            {siteConfig.contact.businessPhone && (
+              <p className="text-xs">{siteConfig.contact.businessPhone}</p>
+            )}
+          </div>
           <p className="text-xs max-w-md md:text-right">
             Plushé and Silk Drip are oral syrups. This page is not medical
             advice. Speak to a pharmacist or doctor before use if you are

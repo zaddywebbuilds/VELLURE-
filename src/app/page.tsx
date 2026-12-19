@@ -2,15 +2,16 @@ import MotionProvider from "@/components/MotionProvider";
 import AnnouncementBar from "@/components/AnnouncementBar";
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
+import OrderSection from "@/components/OrderSection";
 import EmpathySection from "@/components/EmpathySection";
 import AgitationSection from "@/components/AgitationSection";
 import SolutionSection from "@/components/SolutionSection";
 import ProductShowcase from "@/components/ProductShowcase";
 import TransparencySection from "@/components/TransparencySection";
-import TestimonialsSection from "@/components/TestimonialsSection";
+import IngredientsPanel from "@/components/IngredientsPanel";
 import BundleSection from "@/components/BundleSection";
+import TestimonialsSection from "@/components/TestimonialsSection";
 import HowToOrderSection from "@/components/HowToOrderSection";
-import OrderSection from "@/components/OrderSection";
 import FAQSection from "@/components/FAQSection";
 import FinalCTASection from "@/components/FinalCTASection";
 import Footer from "@/components/Footer";
@@ -26,17 +27,18 @@ export default function Home() {
       </div>
 
       <main>
-        {/* Funnel order: concern, consequence, trust, products, price,
-            then the order form, with everything after it supporting the sale. */}
+        {/* Product and price above the fold, order form immediately accessible.
+            The emotional story sections follow below for browsers who scroll. */}
         <HeroSection />
+        <OrderSection />
         <EmpathySection />
         <AgitationSection />
         <SolutionSection />
         <ProductShowcase />
         <TransparencySection />
+        <IngredientsPanel />
         <BundleSection />
         <TestimonialsSection />
-        <OrderSection />
         <HowToOrderSection />
         <FAQSection />
         <FinalCTASection />
